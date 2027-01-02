@@ -1,351 +1,337 @@
 {
-  "updated_at": "2027-01-02T16:00:30.372919+00:00",
+  "updated_at": "2027-01-02T21:26:34.953078+00:00",
   "countries": {
     "US": {
       "name": "United States",
       "youtube": [
         {
+          "title": "Do You Love Me Like A Dog | Love & War | Alia Bhatt, Vicky Kaushal, Sanjay Leela Bhansali, Sunidhi C",
+          "channel": "Saregama Music",
+          "metrics": "22,275,533 views",
+          "url": "https://www.youtube.com/watch?v=QP9H4xAa4ro",
+          "thumbnail": "https://i.ytimg.com/vi/QP9H4xAa4ro/hqdefault.jpg"
+        },
+        {
+          "title": "Garten of Banban: Last Ticket to the Abyss - Official Trailer",
+          "channel": "Euphoric Brothers",
+          "metrics": "557,394 views",
+          "url": "https://www.youtube.com/watch?v=s9sGcpSH1SI",
+          "thumbnail": "https://i.ytimg.com/vi/s9sGcpSH1SI/hqdefault.jpg"
+        },
+        {
+          "title": "FIRST BRAWL TALK OF 2027!",
+          "channel": "Brawl Stars",
+          "metrics": "3,457,410 views",
+          "url": "https://www.youtube.com/watch?v=Ith_3fpEqHk",
+          "thumbnail": "https://i.ytimg.com/vi/Ith_3fpEqHk/hqdefault.jpg"
+        },
+        {
           "title": "Rap Up 2026",
           "channel": "Uncle Murda - Topic",
-          "metrics": "379,047 views",
+          "metrics": "428,856 views",
           "url": "https://www.youtube.com/watch?v=0ng5sW5To04",
           "thumbnail": "https://i.ytimg.com/vi/0ng5sW5To04/hqdefault.jpg"
         },
         {
           "title": "Ahsoka Season 2 | Official Trailer | Streaming January 20 on Disney+",
           "channel": "Star Wars",
-          "metrics": "3,271,498 views",
+          "metrics": "3,410,399 views",
           "url": "https://www.youtube.com/watch?v=fxsU7IsaJm0",
           "thumbnail": "https://i.ytimg.com/vi/fxsU7IsaJm0/hqdefault.jpg"
         },
         {
-          "title": "🔴LIVE | ESCAPE FROM BUNGUS | CLOAKZY X JOHN | NEW MAP/NEW BOSS | NEW YEAR NEW PEANUT | #BUNGULATE",
-          "channel": "TheBurntPeanut",
-          "metrics": "1,242,580 views",
-          "url": "https://www.youtube.com/watch?v=yga38WaQ0-M",
-          "thumbnail": "https://i.ytimg.com/vi/yga38WaQ0-M/hqdefault.jpg"
+          "title": "U.S. and Israel Attack Iran - LIVE Breaking News Coverage & War Updates",
+          "channel": "Agenda-Free TV",
+          "metrics": "997,299 views",
+          "url": "https://www.youtube.com/watch?v=JRQ1owP190Q",
+          "thumbnail": "https://i.ytimg.com/vi/JRQ1owP190Q/hqdefault.jpg"
         },
         {
-          "title": "SPIRIT Pre-Teaser (Telugu): Rendu Hrudayalu | Prabhas, Triptii | Sandeep R Vanga |Bhushan K|Vishal M",
-          "channel": "T-Series Telugu",
-          "metrics": "26,005,809 views",
-          "url": "https://www.youtube.com/watch?v=oNDlHQ0JIcQ",
-          "thumbnail": "https://i.ytimg.com/vi/oNDlHQ0JIcQ/hqdefault.jpg"
+          "title": "[BDAY Project] 성인식",
+          "channel": "CORTIS",
+          "metrics": "848,738 views",
+          "url": "https://www.youtube.com/watch?v=Xt1vs5dGZ7E",
+          "thumbnail": "https://i.ytimg.com/vi/Xt1vs5dGZ7E/hqdefault.jpg"
         },
         {
-          "title": "Silver Palace | Red Rose Character Trailer - Until Death Draws the Curtain",
-          "channel": "Silver Palace",
-          "metrics": "847,557 views",
-          "url": "https://www.youtube.com/watch?v=Vhm2PCC8IAQ",
-          "thumbnail": "https://i.ytimg.com/vi/Vhm2PCC8IAQ/hqdefault.jpg"
+          "title": "I REACTED to Garten of Banban 9 Official Trailer (It’s Insane!)",
+          "channel": "Thinknoodles",
+          "metrics": "101,229 views",
+          "url": "https://www.youtube.com/watch?v=iyO6mF5HeS4",
+          "thumbnail": "https://i.ytimg.com/vi/iyO6mF5HeS4/hqdefault.jpg"
         },
         {
-          "title": "RIDING THE MOON | Moon Sweepers - Part 2",
+          "title": "MARKIPLIER MEASURES UP | Size it Up",
           "channel": "Markiplier",
-          "metrics": "1,144,201 views",
-          "url": "https://www.youtube.com/watch?v=-Hq69UW8nBc",
-          "thumbnail": "https://i.ytimg.com/vi/-Hq69UW8nBc/hqdefault.jpg"
-        },
-        {
-          "title": "Fetty P Franklin x Trap Dickey - RIPPIN AND RUNNIN",
-          "channel": "FETTY P FRANKLIN",
-          "metrics": "137,092 views",
-          "url": "https://www.youtube.com/watch?v=HIE5koojgeI",
-          "thumbnail": "https://i.ytimg.com/vi/HIE5koojgeI/hqdefault.jpg"
-        },
-        {
-          "title": "ANAKIN SKYWALKER & The Mortis Gods! Ahsoka Season 2 Trailer",
-          "channel": "Emergency Awesome",
-          "metrics": "172,944 views",
-          "url": "https://www.youtube.com/watch?v=6B40FrfQKXs",
-          "thumbnail": "https://i.ytimg.com/vi/6B40FrfQKXs/hqdefault.jpg"
-        },
-        {
-          "title": "The Summer Of 94…",
-          "channel": "CaseOh",
-          "metrics": "786,804 views",
-          "url": "https://www.youtube.com/watch?v=CnZ5W8fycAc",
-          "thumbnail": "https://i.ytimg.com/vi/CnZ5W8fycAc/hqdefault.jpg"
-        },
-        {
-          "title": "Do You Love Me Like A Dog | Love & War | Alia Bhatt, Vicky Kaushal, Sanjay Leela Bhansali, Sunidhi C",
-          "channel": "Saregama Music",
-          "metrics": "11,724,001 views",
-          "url": "https://www.youtube.com/watch?v=QP9H4xAa4ro",
-          "thumbnail": "https://i.ytimg.com/vi/QP9H4xAa4ro/hqdefault.jpg"
-        },
-        {
-          "title": "Ahsoka Season 2 Trailer Reaction and BREAKDOWN",
-          "channel": "Star Wars Theory",
-          "metrics": "150,613 views",
-          "url": "https://www.youtube.com/watch?v=7efluElb2sY",
-          "thumbnail": "https://i.ytimg.com/vi/7efluElb2sY/hqdefault.jpg"
-        },
-        {
-          "title": "CHESS SPEEDRUN FROM 100 to 2000 (Episode 1)",
-          "channel": "GothamChess",
-          "metrics": "3,157,528 views",
-          "url": "https://www.youtube.com/watch?v=y2NsgsVaFic",
-          "thumbnail": "https://i.ytimg.com/vi/y2NsgsVaFic/hqdefault.jpg"
-        },
-        {
-          "title": "Tony Camargo - El Año Viejo (Letra) | \"ay, yo no olvido al año viejo\"",
-          "channel": "jostland.",
-          "metrics": "2,543,205 views",
-          "url": "https://www.youtube.com/watch?v=EH3CO7DrpnI",
-          "thumbnail": "https://i.ytimg.com/vi/EH3CO7DrpnI/hqdefault.jpg"
-        },
-        {
-          "title": "HOLY. FINAL AHSOKA TRAILER FULL BREAKDOWN",
-          "channel": "EckhartsLadder",
-          "metrics": "160,304 views",
-          "url": "https://www.youtube.com/watch?v=YEdzKs1okEE",
-          "thumbnail": "https://i.ytimg.com/vi/YEdzKs1okEE/hqdefault.jpg"
-        },
-        {
-          "title": "SPEED RUNNING TO 800 ELO",
-          "channel": "Jynxzi",
-          "metrics": "1,680,671 views",
-          "url": "https://www.youtube.com/watch?v=lltZxSP8hto",
-          "thumbnail": "https://i.ytimg.com/vi/lltZxSP8hto/hqdefault.jpg"
-        },
-        {
-          "title": "Lainey Wilson – New Year’s Eve Medley (Live from Dick Clark’s New Year’s Rockin’ Eve 2027)",
-          "channel": "Lainey Wilson",
-          "metrics": "557,286 views",
-          "url": "https://www.youtube.com/watch?v=w7_NihOaoa8",
-          "thumbnail": "https://i.ytimg.com/vi/w7_NihOaoa8/hqdefault.jpg"
-        },
-        {
-          "title": "P-VALLEY SEASON 3 EPISODE 7 TRAILER!!!",
-          "channel": "MarcDarkTV",
-          "metrics": "51,792 views",
-          "url": "https://www.youtube.com/watch?v=GAZ-97xOHIA",
-          "thumbnail": "https://i.ytimg.com/vi/GAZ-97xOHIA/hqdefault.jpg"
-        },
-        {
-          "title": "I Entered A Duo Hunger Games Tournament With Ludwig…",
-          "channel": "Joe Bart Games",
-          "metrics": "745,921 views",
-          "url": "https://www.youtube.com/watch?v=c9uMUSSrTpc",
-          "thumbnail": "https://i.ytimg.com/vi/c9uMUSSrTpc/hqdefault.jpg"
-        },
-        {
-          "title": "SZA - Scorsese Baby Daddy (Official Video)",
-          "channel": "SZA",
-          "metrics": "1,147,350 views",
-          "url": "https://www.youtube.com/watch?v=qkyh-S0oG58",
-          "thumbnail": "https://i.ytimg.com/vi/qkyh-S0oG58/hqdefault.jpg"
-        },
-        {
-          "title": "Dracula by Stern Pinball Teaser Trailer",
-          "channel": "Stern Pinball",
-          "metrics": "24,997 views",
-          "url": "https://www.youtube.com/watch?v=jha0iNY6wJs",
-          "thumbnail": "https://i.ytimg.com/vi/jha0iNY6wJs/hqdefault.jpg"
-        },
-        {
-          "title": "ROBLOX THATS NOT AUNTIE…",
-          "channel": "Techys",
-          "metrics": "836,871 views",
-          "url": "https://www.youtube.com/watch?v=RoyE9AezTF4",
-          "thumbnail": "https://i.ytimg.com/vi/RoyE9AezTF4/hqdefault.jpg"
-        },
-        {
-          "title": "AFRICAN FLOW",
-          "channel": "DATBOYHAJ - Topic",
-          "metrics": "102,006 views",
-          "url": "https://www.youtube.com/watch?v=wS8wPvuplWg",
-          "thumbnail": "https://i.ytimg.com/vi/wS8wPvuplWg/hqdefault.jpg"
-        },
-        {
-          "title": "AHSOKA DEEZ NUTS – Ahsoka Season 2 Official Trailer FNT REACTION",
-          "channel": "Nerdrotic Daily",
-          "metrics": "56,128 views",
-          "url": "https://www.youtube.com/watch?v=i_qIIzpK61w",
-          "thumbnail": "https://i.ytimg.com/vi/i_qIIzpK61w/hqdefault.jpg"
-        },
-        {
-          "title": "Sean Rii - Meme Tonight (Official Music Video)",
-          "channel": "Sean Rii",
-          "metrics": "877,147 views",
-          "url": "https://www.youtube.com/watch?v=Z1jtavBTw7U",
-          "thumbnail": "https://i.ytimg.com/vi/Z1jtavBTw7U/hqdefault.jpg"
-        },
-        {
-          "title": "I Became A Teacher In Roblox..",
-          "channel": "Foltyn",
-          "metrics": "839,956 views",
-          "url": "https://www.youtube.com/watch?v=lbtpRQoWEng",
-          "thumbnail": "https://i.ytimg.com/vi/lbtpRQoWEng/hqdefault.jpg"
-        },
-        {
-          "title": "Lion",
-          "channel": "John Michael Howell - Topic",
-          "metrics": "124,450 views",
-          "url": "https://www.youtube.com/watch?v=dgj02PQcPMA",
-          "thumbnail": "https://i.ytimg.com/vi/dgj02PQcPMA/hqdefault.jpg"
-        },
-        {
-          "title": "The 200 Days challenge in 60 seconds in 2027 is already making me toxic",
-          "channel": "Kubz Scouts",
-          "metrics": "209,142 views",
-          "url": "https://www.youtube.com/watch?v=h4YnaIIYNXU",
-          "thumbnail": "https://i.ytimg.com/vi/h4YnaIIYNXU/hqdefault.jpg"
-        },
-        {
-          "title": "BigXthaPlug - ONE (Official Xclusive Visualizer)",
-          "channel": "BigXthaPlug",
-          "metrics": "146,160 views",
-          "url": "https://www.youtube.com/watch?v=Gfjw8foeB3k",
-          "thumbnail": "https://i.ytimg.com/vi/Gfjw8foeB3k/hqdefault.jpg"
-        },
-        {
-          "title": "New Grok is MOGGING every AI..",
-          "channel": "Asmongold TV  ",
-          "metrics": "1,220,310 views",
-          "url": "https://www.youtube.com/watch?v=v6e2OLVdbDE",
-          "thumbnail": "https://i.ytimg.com/vi/v6e2OLVdbDE/hqdefault.jpg"
-        },
-        {
-          "title": "Vicente Fernandez - Sublime Mujer (Letra)",
-          "channel": "Romantic Music",
-          "metrics": "672,131 views",
-          "url": "https://www.youtube.com/watch?v=qVK23OUrQGM",
-          "thumbnail": "https://i.ytimg.com/vi/qVK23OUrQGM/hqdefault.jpg"
-        },
-        {
-          "title": "No One Can TOUCH APHMAU!",
-          "channel": "Aphmau",
-          "metrics": "499,854 views",
-          "url": "https://www.youtube.com/watch?v=UsIIpuunJcw",
-          "thumbnail": "https://i.ytimg.com/vi/UsIIpuunJcw/hqdefault.jpg"
-        },
-        {
-          "title": "New Years Music Playlist ✨ 2027 Mix 🎉 Party Music",
-          "channel": "Sweet Treats",
-          "metrics": "1,762,788 views",
-          "url": "https://www.youtube.com/watch?v=YmdV7IW8VkM",
-          "thumbnail": "https://i.ytimg.com/vi/YmdV7IW8VkM/hqdefault.jpg"
-        },
-        {
-          "title": "GTA 5, But We Have INFINITE STARS...",
-          "channel": "TechyCrew",
-          "metrics": "681,632 views",
-          "url": "https://www.youtube.com/watch?v=ry97f4VNOKo",
-          "thumbnail": "https://i.ytimg.com/vi/ry97f4VNOKo/hqdefault.jpg"
-        },
-        {
-          "title": "Liku Piku",
-          "channel": "Jura (3 Dise) - Topic",
-          "metrics": "97,374 views",
-          "url": "https://www.youtube.com/watch?v=gfKfbhT-3Xg",
-          "thumbnail": "https://i.ytimg.com/vi/gfKfbhT-3Xg/hqdefault.jpg"
-        },
-        {
-          "title": "THINKING SPACE II 95%x3 (29-100x5, 46-100x23 💀) 🔴 35 END ATTEMPTS",
-          "channel": "Doggie",
-          "metrics": "677,645 views",
-          "url": "https://www.youtube.com/watch?v=OrIVKzQ5C6U",
-          "thumbnail": "https://i.ytimg.com/vi/OrIVKzQ5C6U/hqdefault.jpg"
-        },
-        {
-          "title": "Don Omar - Danza Kuduro Remix",
-          "channel": "Mohib Beats",
-          "metrics": "8,369,061 views",
-          "url": "https://www.youtube.com/watch?v=Vf-WdBjPmnw",
-          "thumbnail": "https://i.ytimg.com/vi/Vf-WdBjPmnw/hqdefault.jpg"
-        },
-        {
-          "title": "I Added Every Nuke Mod Without Testing Them",
-          "channel": "Doni Bobes",
-          "metrics": "391,275 views",
-          "url": "https://www.youtube.com/watch?v=quB87nOnGG8",
-          "thumbnail": "https://i.ytimg.com/vi/quB87nOnGG8/hqdefault.jpg"
+          "metrics": "396,296 views",
+          "url": "https://www.youtube.com/watch?v=tgcUHDWRS10",
+          "thumbnail": "https://i.ytimg.com/vi/tgcUHDWRS10/hqdefault.jpg"
         },
         {
           "title": "Lee Know \"Phone Me (Feat. PENOMECO)\" M/V Teaser",
           "channel": "JYP Entertainment",
-          "metrics": "422,984 views",
+          "metrics": "810,267 views",
           "url": "https://www.youtube.com/watch?v=f7pMLNFkZTg",
           "thumbnail": "https://i.ytimg.com/vi/f7pMLNFkZTg/hqdefault.jpg"
         },
         {
-          "title": "I Added Legs To Gilla...",
-          "channel": "Erik1515",
-          "metrics": "475,759 views",
-          "url": "https://www.youtube.com/watch?v=ZO3dVwmZ_ZI",
-          "thumbnail": "https://i.ytimg.com/vi/ZO3dVwmZ_ZI/hqdefault.jpg"
+          "title": "RUN MONSTER RUN | Ep. 3 Trailer",
+          "channel": "Run Monster Run",
+          "metrics": "201,764 views",
+          "url": "https://www.youtube.com/watch?v=pu3oXvEPnG0",
+          "thumbnail": "https://i.ytimg.com/vi/pu3oXvEPnG0/hqdefault.jpg"
         },
         {
-          "title": "Vicente Fernández - Por Tu Maldito Amor (Letra / Lyrics)",
-          "channel": "beats and beats",
-          "metrics": "727,090 views",
-          "url": "https://www.youtube.com/watch?v=xi5aqbqnSxU",
-          "thumbnail": "https://i.ytimg.com/vi/xi5aqbqnSxU/hqdefault.jpg"
+          "title": "🔴LIVE | ESCAPE FROM BUNGUS | CLOAKZY X JOHN | NEW MAP/NEW BOSS | NEW YEAR NEW PEANUT | #BUNGULATE",
+          "channel": "TheBurntPeanut",
+          "metrics": "1,294,176 views",
+          "url": "https://www.youtube.com/watch?v=yga38WaQ0-M",
+          "thumbnail": "https://i.ytimg.com/vi/yga38WaQ0-M/hqdefault.jpg"
         },
         {
-          "title": "HUGE performance improvements to 10,240 player Mario Kart Wii",
-          "channel": "Poofesure",
-          "metrics": "258,669 views",
-          "url": "https://www.youtube.com/watch?v=hy2MxwkP3Wg",
-          "thumbnail": "https://i.ytimg.com/vi/hy2MxwkP3Wg/hqdefault.jpg"
+          "title": "Two Truths and a Lie",
+          "channel": "Jon Pardi - Topic",
+          "metrics": "49,352 views",
+          "url": "https://www.youtube.com/watch?v=autBrDPNYJg",
+          "thumbnail": "https://i.ytimg.com/vi/autBrDPNYJg/hqdefault.jpg"
         },
         {
-          "title": "Auld Lang Syne (with lyrics) - The Most BEAUTIFUL New Year's Song!",
-          "channel": "Rosemary Siemens",
-          "metrics": "623,718 views",
-          "url": "https://www.youtube.com/watch?v=NS0F7R47LKU",
-          "thumbnail": "https://i.ytimg.com/vi/NS0F7R47LKU/hqdefault.jpg"
+          "title": "ANAKIN SKYWALKER & The Mortis Gods! Ahsoka Season 2 Trailer",
+          "channel": "Emergency Awesome",
+          "metrics": "217,464 views",
+          "url": "https://www.youtube.com/watch?v=6B40FrfQKXs",
+          "thumbnail": "https://i.ytimg.com/vi/6B40FrfQKXs/hqdefault.jpg"
         },
         {
-          "title": "VR Chat Players Have Serious Anger Issues",
-          "channel": "ProximityChat",
-          "metrics": "492,220 views",
-          "url": "https://www.youtube.com/watch?v=BEsUrIjMo4w",
-          "thumbnail": "https://i.ytimg.com/vi/BEsUrIjMo4w/hqdefault.jpg"
+          "title": "We Built a SECRET BASE Inside a TOILET in Minecraft...",
+          "channel": "TechyCraft",
+          "metrics": "387,438 views",
+          "url": "https://www.youtube.com/watch?v=9jYoykONTFI",
+          "thumbnail": "https://i.ytimg.com/vi/9jYoykONTFI/hqdefault.jpg"
         },
         {
-          "title": "BOOGERS",
-          "channel": "Release - Topic",
-          "metrics": "68,703 views",
-          "url": "https://www.youtube.com/watch?v=QLHkBFPSw1w",
-          "thumbnail": "https://i.ytimg.com/vi/QLHkBFPSw1w/hqdefault.jpg"
+          "title": "Lil Tony Official -  BOOGERS (OFFICIAL VIDEO) DIR: @drevegas",
+          "channel": "Lil Tony Official",
+          "metrics": "37,058 views",
+          "url": "https://www.youtube.com/watch?v=RZTr_8ORFM8",
+          "thumbnail": "https://i.ytimg.com/vi/RZTr_8ORFM8/hqdefault.jpg"
         },
         {
-          "title": "FEAR",
-          "channel": "videogamedunkey",
-          "metrics": "1,026,055 views",
-          "url": "https://www.youtube.com/watch?v=P8vocoN3Sn8",
-          "thumbnail": "https://i.ytimg.com/vi/P8vocoN3Sn8/hqdefault.jpg"
+          "title": "Bears-Lions hype trailer | Bears Buzz | Chicago Bears",
+          "channel": "Chicago Bears",
+          "metrics": "34,047 views",
+          "url": "https://www.youtube.com/watch?v=VbwAt-FEQjs",
+          "thumbnail": "https://i.ytimg.com/vi/VbwAt-FEQjs/hqdefault.jpg"
         },
         {
-          "title": "Kevin Gates - Hairdresser in Atlanta",
-          "channel": "kevingatesTV",
-          "metrics": "115,497 views",
-          "url": "https://www.youtube.com/watch?v=WmkcXPEtUEg",
-          "thumbnail": "https://i.ytimg.com/vi/WmkcXPEtUEg/hqdefault.jpg"
+          "title": "The Summer Of 94…",
+          "channel": "CaseOh",
+          "metrics": "943,697 views",
+          "url": "https://www.youtube.com/watch?v=CnZ5W8fycAc",
+          "thumbnail": "https://i.ytimg.com/vi/CnZ5W8fycAc/hqdefault.jpg"
         },
         {
-          "title": "I SAW THE DISGUISE COME OFF...",
-          "channel": "Johnny and Marty",
-          "metrics": "218,357 views",
-          "url": "https://www.youtube.com/watch?v=ijWd82CQ0FE",
-          "thumbnail": "https://i.ytimg.com/vi/ijWd82CQ0FE/hqdefault.jpg"
+          "title": "Fetty P Franklin x Trap Dickey - RIPPIN AND RUNNIN",
+          "channel": "FETTY P FRANKLIN",
+          "metrics": "165,830 views",
+          "url": "https://www.youtube.com/watch?v=HIE5koojgeI",
+          "thumbnail": "https://i.ytimg.com/vi/HIE5koojgeI/hqdefault.jpg"
         },
         {
-          "title": "Tun Jotha - Video | Nikitha | Mamitha Baiju, Anamika | @SaiAbhyankkar | The Alpha Unit | PR Show",
-          "channel": "Think Music India",
-          "metrics": "12,483,145 views",
-          "url": "https://www.youtube.com/watch?v=ltvCiW_BGyU",
-          "thumbnail": "https://i.ytimg.com/vi/ltvCiW_BGyU/hqdefault.jpg"
+          "title": "Silver Palace | Red Rose Character Trailer - Until Death Draws the Curtain",
+          "channel": "Silver Palace",
+          "metrics": "1,049,279 views",
+          "url": "https://www.youtube.com/watch?v=Vhm2PCC8IAQ",
+          "thumbnail": "https://i.ytimg.com/vi/Vhm2PCC8IAQ/hqdefault.jpg"
         },
         {
-          "title": "RDC FUNNIEST MOMENTS OF 2026",
-          "channel": "RDC Live",
-          "metrics": "101,145 views",
-          "url": "https://www.youtube.com/watch?v=y00HjCt575c",
-          "thumbnail": "https://i.ytimg.com/vi/y00HjCt575c/hqdefault.jpg"
+          "title": "CHESS SPEEDRUN FROM 100 to 2000 (Episode 1)",
+          "channel": "GothamChess",
+          "metrics": "4,077,111 views",
+          "url": "https://www.youtube.com/watch?v=y2NsgsVaFic",
+          "thumbnail": "https://i.ytimg.com/vi/y2NsgsVaFic/hqdefault.jpg"
+        },
+        {
+          "title": "This Gon Be My Year",
+          "channel": "Big Willie - Topic",
+          "metrics": "22,687 views",
+          "url": "https://www.youtube.com/watch?v=GwIHEP_kaDQ",
+          "thumbnail": "https://i.ytimg.com/vi/GwIHEP_kaDQ/hqdefault.jpg"
+        },
+        {
+          "title": "The Mimic - Rage Chapter 2 Trailer",
+          "channel": "CTStudios",
+          "metrics": "98,901 views",
+          "url": "https://www.youtube.com/watch?v=Of1l6A4jpbU",
+          "thumbnail": "https://i.ytimg.com/vi/Of1l6A4jpbU/hqdefault.jpg"
+        },
+        {
+          "title": "I Became The PRESIDENT in Roblox...",
+          "channel": "More Techy",
+          "metrics": "232,737 views",
+          "url": "https://www.youtube.com/watch?v=rCYbL0aYTJo",
+          "thumbnail": "https://i.ytimg.com/vi/rCYbL0aYTJo/hqdefault.jpg"
+        },
+        {
+          "title": "Brincando El Año",
+          "channel": "Los Naipes De Sinaloa - Topic",
+          "metrics": "60,787 views",
+          "url": "https://www.youtube.com/watch?v=dOtlzqBQRo4",
+          "thumbnail": "https://i.ytimg.com/vi/dOtlzqBQRo4/hqdefault.jpg"
+        },
+        {
+          "title": "Danganronpa 2x2 Character Trailer: Details You Missed",
+          "channel": "Weeby Newz",
+          "metrics": "11,446 views",
+          "url": "https://www.youtube.com/watch?v=FLcww6v8OJ0",
+          "thumbnail": "https://i.ytimg.com/vi/FLcww6v8OJ0/hqdefault.jpg"
+        },
+        {
+          "title": "SPEED RUNNING TO 800 ELO",
+          "channel": "Jynxzi",
+          "metrics": "1,721,683 views",
+          "url": "https://www.youtube.com/watch?v=lltZxSP8hto",
+          "thumbnail": "https://i.ytimg.com/vi/lltZxSP8hto/hqdefault.jpg"
+        },
+        {
+          "title": "SPIRIT Pre-Teaser (Telugu): Rendu Hrudayalu | Prabhas, Triptii | Sandeep R Vanga |Bhushan K|Vishal M",
+          "channel": "T-Series Telugu",
+          "metrics": "28,441,141 views",
+          "url": "https://www.youtube.com/watch?v=oNDlHQ0JIcQ",
+          "thumbnail": "https://i.ytimg.com/vi/oNDlHQ0JIcQ/hqdefault.jpg"
+        },
+        {
+          "title": "Ahsoka Season 2 Trailer Reaction and BREAKDOWN",
+          "channel": "Star Wars Theory",
+          "metrics": "174,123 views",
+          "url": "https://www.youtube.com/watch?v=7efluElb2sY",
+          "thumbnail": "https://i.ytimg.com/vi/7efluElb2sY/hqdefault.jpg"
+        },
+        {
+          "title": "Por Ahí Cantando",
+          "channel": "Los Dos Carnales - Topic",
+          "metrics": "80,381 views",
+          "url": "https://www.youtube.com/watch?v=MaLoOsltRM0",
+          "thumbnail": "https://i.ytimg.com/vi/MaLoOsltRM0/hqdefault.jpg"
+        },
+        {
+          "title": "HOLY. FINAL AHSOKA TRAILER FULL BREAKDOWN",
+          "channel": "EckhartsLadder",
+          "metrics": "195,947 views",
+          "url": "https://www.youtube.com/watch?v=YEdzKs1okEE",
+          "thumbnail": "https://i.ytimg.com/vi/YEdzKs1okEE/hqdefault.jpg"
+        },
+        {
+          "title": "How One YouTuber Fooled the Entire Internet",
+          "channel": "Ludwin",
+          "metrics": "287,727 views",
+          "url": "https://www.youtube.com/watch?v=uGVMRyutOb8",
+          "thumbnail": "https://i.ytimg.com/vi/uGVMRyutOb8/hqdefault.jpg"
+        },
+        {
+          "title": "Tony Camargo - El Año Viejo (Letra) | \"ay, yo no olvido al año viejo\"",
+          "channel": "jostland.",
+          "metrics": "2,556,286 views",
+          "url": "https://www.youtube.com/watch?v=EH3CO7DrpnI",
+          "thumbnail": "https://i.ytimg.com/vi/EH3CO7DrpnI/hqdefault.jpg"
+        },
+        {
+          "title": "I THOUGHT WE WERE HERE TO PLAY POOL?! [Pool Of Madness]",
+          "channel": "Joe Bart Games",
+          "metrics": "232,750 views",
+          "url": "https://www.youtube.com/watch?v=QRm9PGi93as",
+          "thumbnail": "https://i.ytimg.com/vi/QRm9PGi93as/hqdefault.jpg"
+        },
+        {
+          "title": "AFRICAN FLOW",
+          "channel": "DATBOYHAJ - Topic",
+          "metrics": "133,675 views",
+          "url": "https://www.youtube.com/watch?v=wS8wPvuplWg",
+          "thumbnail": "https://i.ytimg.com/vi/wS8wPvuplWg/hqdefault.jpg"
+        },
+        {
+          "title": "Lion",
+          "channel": "John Michael Howell - Topic",
+          "metrics": "157,335 views",
+          "url": "https://www.youtube.com/watch?v=dgj02PQcPMA",
+          "thumbnail": "https://i.ytimg.com/vi/dgj02PQcPMA/hqdefault.jpg"
+        },
+        {
+          "title": "ROBLOX THATS NOT AUNTIE…",
+          "channel": "Techys",
+          "metrics": "916,438 views",
+          "url": "https://www.youtube.com/watch?v=RoyE9AezTF4",
+          "thumbnail": "https://i.ytimg.com/vi/RoyE9AezTF4/hqdefault.jpg"
+        },
+        {
+          "title": "Lainey Wilson – New Year’s Eve Medley (Live from Dick Clark’s New Year’s Rockin’ Eve 2027)",
+          "channel": "Lainey Wilson",
+          "metrics": "591,887 views",
+          "url": "https://www.youtube.com/watch?v=w7_NihOaoa8",
+          "thumbnail": "https://i.ytimg.com/vi/w7_NihOaoa8/hqdefault.jpg"
+        },
+        {
+          "title": "BigXthaPlug - ONE (Official Xclusive Visualizer)",
+          "channel": "BigXthaPlug",
+          "metrics": "177,993 views",
+          "url": "https://www.youtube.com/watch?v=Gfjw8foeB3k",
+          "thumbnail": "https://i.ytimg.com/vi/Gfjw8foeB3k/hqdefault.jpg"
+        },
+        {
+          "title": "Minecraft, But You Can Trip Over A Pixel…",
+          "channel": "PrestonPlayz",
+          "metrics": "157,635 views",
+          "url": "https://www.youtube.com/watch?v=8PrPxFlc0wo",
+          "thumbnail": "https://i.ytimg.com/vi/8PrPxFlc0wo/hqdefault.jpg"
+        },
+        {
+          "title": "Sean Rii - Meme Tonight (Official Music Video)",
+          "channel": "Sean Rii",
+          "metrics": "879,261 views",
+          "url": "https://www.youtube.com/watch?v=Z1jtavBTw7U",
+          "thumbnail": "https://i.ytimg.com/vi/Z1jtavBTw7U/hqdefault.jpg"
+        },
+        {
+          "title": "WE KILLED STRAWBERRY ELEPHANT...",
+          "channel": "Techy Plays",
+          "metrics": "198,352 views",
+          "url": "https://www.youtube.com/watch?v=YeQDt21ieSk",
+          "thumbnail": "https://i.ytimg.com/vi/YeQDt21ieSk/hqdefault.jpg"
+        },
+        {
+          "title": "Liku Piku",
+          "channel": "Jura (3 Dise) - Topic",
+          "metrics": "97,790 views",
+          "url": "https://www.youtube.com/watch?v=gfKfbhT-3Xg",
+          "thumbnail": "https://i.ytimg.com/vi/gfKfbhT-3Xg/hqdefault.jpg"
+        },
+        {
+          "title": "I Played EVERY Minigame in Gilla!",
+          "channel": "Slat",
+          "metrics": "90,170 views",
+          "url": "https://www.youtube.com/watch?v=llTot5Lt7XM",
+          "thumbnail": "https://i.ytimg.com/vi/llTot5Lt7XM/hqdefault.jpg"
+        },
+        {
+          "title": "Don Omar - Danza Kuduro Remix",
+          "channel": "Mohib Beats",
+          "metrics": "8,712,235 views",
+          "url": "https://www.youtube.com/watch?v=Vf-WdBjPmnw",
+          "thumbnail": "https://i.ytimg.com/vi/Vf-WdBjPmnw/hqdefault.jpg"
+        },
+        {
+          "title": "28 GILLA Myths That Feel Like HACKING",
+          "channel": "ChubbierSnail",
+          "metrics": "147,045 views",
+          "url": "https://www.youtube.com/watch?v=s5H4EVh2e5I",
+          "thumbnail": "https://i.ytimg.com/vi/s5H4EVh2e5I/hqdefault.jpg"
+        },
+        {
+          "title": "SZA - Scorsese Baby Daddy (Official Video)",
+          "channel": "SZA",
+          "metrics": "1,206,727 views",
+          "url": "https://www.youtube.com/watch?v=qkyh-S0oG58",
+          "thumbnail": "https://i.ytimg.com/vi/qkyh-S0oG58/hqdefault.jpg"
         }
       ]
     },
@@ -355,352 +341,352 @@
         {
           "title": "SPIRIT Pre-Teaser (Telugu): Rendu Hrudayalu | Prabhas, Triptii | Sandeep R Vanga |Bhushan K|Vishal M",
           "channel": "T-Series Telugu",
-          "metrics": "26,005,809 views",
+          "metrics": "28,441,141 views",
           "url": "https://www.youtube.com/watch?v=oNDlHQ0JIcQ",
           "thumbnail": "https://i.ytimg.com/vi/oNDlHQ0JIcQ/hqdefault.jpg"
         },
         {
           "title": "Spirit Trailer | Prabhas | Vivek Oberoi | Prakash Raj | Sandeep Reddy Vanga | Prabhas Spirit Trailer",
           "channel": "Cinema Matters",
-          "metrics": "2,080,321 views",
+          "metrics": "2,112,688 views",
           "url": "https://www.youtube.com/watch?v=O127DlnGIlo",
           "thumbnail": "https://i.ytimg.com/vi/O127DlnGIlo/hqdefault.jpg"
         },
         {
           "title": "STEALING A SUPERCAR FROM A TRUCK | GTA 6 GAMEPLAY #14",
           "channel": "Techno Gamerz",
-          "metrics": "7,602,103 views",
+          "metrics": "8,211,642 views",
           "url": "https://www.youtube.com/watch?v=nHJiakctXQs",
           "thumbnail": "https://i.ytimg.com/vi/nHJiakctXQs/hqdefault.jpg"
         },
         {
-          "title": "Tun Jotha - Video | Nikitha | Mamitha Baiju, Anamika | @SaiAbhyankkar | The Alpha Unit | PR Show",
-          "channel": "Think Music India",
-          "metrics": "12,483,145 views",
-          "url": "https://www.youtube.com/watch?v=ltvCiW_BGyU",
-          "thumbnail": "https://i.ytimg.com/vi/ltvCiW_BGyU/hqdefault.jpg"
+          "title": "Do You Love Me Like A Dog | Love & War | Alia Bhatt, Vicky Kaushal, Sanjay Leela Bhansali, Sunidhi C",
+          "channel": "Saregama Music",
+          "metrics": "22,275,533 views",
+          "url": "https://www.youtube.com/watch?v=QP9H4xAa4ro",
+          "thumbnail": "https://i.ytimg.com/vi/QP9H4xAa4ro/hqdefault.jpg"
         },
         {
           "title": "Spirit Pre-Teaser Was Crazy!! King & Monster Controversy? - Flick the News 111",
           "channel": "FlickVerse",
-          "metrics": "1,187,001 views",
+          "metrics": "1,285,019 views",
           "url": "https://www.youtube.com/watch?v=49tsHMDuP7Q",
           "thumbnail": "https://i.ytimg.com/vi/49tsHMDuP7Q/hqdefault.jpg"
         },
         {
+          "title": "WE GOT STUCK IN SNOW AT -40°",
+          "channel": "Ujjwal",
+          "metrics": "3,240,142 views",
+          "url": "https://www.youtube.com/watch?v=rPleHkznuzY",
+          "thumbnail": "https://i.ytimg.com/vi/rPleHkznuzY/hqdefault.jpg"
+        },
+        {
+          "title": "Tun Jotha - Video | Nikitha | Mamitha Baiju, Anamika | @SaiAbhyankkar | The Alpha Unit | PR Show",
+          "channel": "Think Music India",
+          "metrics": "15,013,605 views",
+          "url": "https://www.youtube.com/watch?v=ltvCiW_BGyU",
+          "thumbnail": "https://i.ytimg.com/vi/ltvCiW_BGyU/hqdefault.jpg"
+        },
+        {
+          "title": "Spirit Pre Teaser (Telugu) 2027 | Prabhas & Triptii Dimri | Sandeep Reddy Vanga | 4K",
+          "channel": "S-Series Studio ",
+          "metrics": "941,941 views",
+          "url": "https://www.youtube.com/watch?v=nOvObyg03QY",
+          "thumbnail": "https://i.ytimg.com/vi/nOvObyg03QY/hqdefault.jpg"
+        },
+        {
           "title": "SHERU BHAI GAVE RIYA A SHOCKING NEW YEAR SURPRISE! 😱🎁❤️ | INDIAN THEFT AUTO SIMULATOR",
           "channel": "ANAXGAMING",
-          "metrics": "1,350,393 views",
+          "metrics": "1,460,556 views",
           "url": "https://www.youtube.com/watch?v=eELArC_fYe0",
           "thumbnail": "https://i.ytimg.com/vi/eELArC_fYe0/hqdefault.jpg"
         },
         {
           "title": "#Video | 1 जनवरी | Khesari Lal Yadav | 1 January Bhojpuri Song | Happy New Year 2027 Special",
           "channel": "Ananta Music World",
-          "metrics": "2,353,698 views",
+          "metrics": "2,397,360 views",
           "url": "https://www.youtube.com/watch?v=h7mQ1zFxo6M",
           "thumbnail": "https://i.ytimg.com/vi/h7mQ1zFxo6M/hqdefault.jpg"
         },
         {
-          "title": "Spirit Pre Teaser (Telugu) 2027 | Prabhas & Triptii Dimri | Sandeep Reddy Vanga | 4K",
-          "channel": "S-Series Studio ",
-          "metrics": "845,879 views",
-          "url": "https://www.youtube.com/watch?v=nOvObyg03QY",
-          "thumbnail": "https://i.ytimg.com/vi/nOvObyg03QY/hqdefault.jpg"
-        },
-        {
-          "title": "WE GOT STUCK IN SNOW AT -40°",
-          "channel": "Ujjwal",
-          "metrics": "2,430,907 views",
-          "url": "https://www.youtube.com/watch?v=rPleHkznuzY",
-          "thumbnail": "https://i.ytimg.com/vi/rPleHkznuzY/hqdefault.jpg"
-        },
-        {
-          "title": "Do You Love Me Like A Dog | Love & War | Alia Bhatt, Vicky Kaushal, Sanjay Leela Bhansali, Sunidhi C",
-          "channel": "Saregama Music",
-          "metrics": "11,724,001 views",
-          "url": "https://www.youtube.com/watch?v=QP9H4xAa4ro",
-          "thumbnail": "https://i.ytimg.com/vi/QP9H4xAa4ro/hqdefault.jpg"
-        },
-        {
           "title": "Kisi Ko Batana Mat - Official Trailer",
           "channel": "Anubhav Singh Bassi",
-          "metrics": "1,494,594 views",
+          "metrics": "1,670,636 views",
           "url": "https://www.youtube.com/watch?v=X2D8Wd9lS7g",
           "thumbnail": "https://i.ytimg.com/vi/X2D8Wd9lS7g/hqdefault.jpg"
         },
         {
-          "title": "Riya Called Chhote Sheru to the Sugarcane Field 😱🌾 Then Ki Gupshup! 😂❤️",
-          "channel": "KAPIL X GAMING ",
-          "metrics": "1,035,736 views",
-          "url": "https://www.youtube.com/watch?v=BV9h53-K4qI",
-          "thumbnail": "https://i.ytimg.com/vi/BV9h53-K4qI/hqdefault.jpg"
+          "title": "WE BUILT THREE HOUSES FOR US 😍 CHALLENGE 🔥 | PULLOTHI",
+          "channel": "PULLOTHI",
+          "metrics": "490,637 views",
+          "url": "https://www.youtube.com/watch?v=Kgzecch5bBI",
+          "thumbnail": "https://i.ytimg.com/vi/Kgzecch5bBI/hqdefault.jpg"
         },
         {
           "title": "SR= 2525 ASLAM SINGER ZAMIDAR {मत लगा कर ग़म की story} HAPPY NEW YEAR LETEST 4K AUDIO VIDEO SONG ",
           "channel": "Aslam Singer Zamidar",
-          "metrics": "734,364 views",
+          "metrics": "786,219 views",
           "url": "https://www.youtube.com/watch?v=ZAjWGVtHx6Q",
           "thumbnail": "https://i.ytimg.com/vi/ZAjWGVtHx6Q/hqdefault.jpg"
         },
         {
           "title": "BHIDANT भिड़ंत (Teaser) | Uttar kumar new movie 2027 | Lovely Rajput | Rajlaxmi",
           "channel": "Rajbala",
-          "metrics": "431,245 views",
+          "metrics": "497,703 views",
           "url": "https://www.youtube.com/watch?v=zPxvkqYToas",
           "thumbnail": "https://i.ytimg.com/vi/zPxvkqYToas/hqdefault.jpg"
         },
         {
-          "title": "Sheru Bhai Slapped Chhota Sheru - Sheru Bhai Life Simulator",
-          "channel": "Udgama Plays",
-          "metrics": "244,035 views",
-          "url": "https://www.youtube.com/watch?v=z1G2WSoYgbU",
-          "thumbnail": "https://i.ytimg.com/vi/z1G2WSoYgbU/hqdefault.jpg"
+          "title": "Riya Called Chhote Sheru to the Sugarcane Field 😱🌾 Then Ki Gupshup! 😂❤️",
+          "channel": "KAPIL X GAMING ",
+          "metrics": "1,145,646 views",
+          "url": "https://www.youtube.com/watch?v=BV9h53-K4qI",
+          "thumbnail": "https://i.ytimg.com/vi/BV9h53-K4qI/hqdefault.jpg"
         },
         {
-          "title": "#Video | फिर से नहाए के परी | #Khesari Lal Yadav | #Shilpi Raj | Akanksha Puri | New Bhojpuri Song",
-          "channel": "Yashi Films",
-          "metrics": "5,906,998 views",
-          "url": "https://www.youtube.com/watch?v=3O8krIm-qNg",
-          "thumbnail": "https://i.ytimg.com/vi/3O8krIm-qNg/hqdefault.jpg"
+          "title": "Slipper Uchi Eddi Aale(Official Video) Pranjal Dahiya | Mandeep | Srishati | New Haryanvi Song 2027",
+          "channel": "Cult Music",
+          "metrics": "11,091,284 views",
+          "url": "https://www.youtube.com/watch?v=zv7kPRf10kA",
+          "thumbnail": "https://i.ytimg.com/vi/zv7kPRf10kA/hqdefault.jpg"
         },
         {
           "title": "THE POND | CHAPTER 9 | Teaser | Coming Soon !!",
           "channel": "LLN MOVIES",
-          "metrics": "268,000 views",
+          "metrics": "288,308 views",
           "url": "https://www.youtube.com/watch?v=UJ0voxk16BY",
           "thumbnail": "https://i.ytimg.com/vi/UJ0voxk16BY/hqdefault.jpg"
         },
         {
           "title": "Escaping PRISON by ANY way possible in VR !!",
           "channel": "Lovely Boss",
-          "metrics": "351,886 views",
+          "metrics": "416,835 views",
           "url": "https://www.youtube.com/watch?v=M4gQBkUSOAM",
           "thumbnail": "https://i.ytimg.com/vi/M4gQBkUSOAM/hqdefault.jpg"
         },
         {
-          "title": "Dil Tote Tote Ho Gaya - Video Song | Bichhoo | Shweta Shetty, Hansraj Han | Bobby Deol, Rani M",
-          "channel": "T-Series Bollywood Classics",
-          "metrics": "850,676 views",
-          "url": "https://www.youtube.com/watch?v=tHChmt_3234",
-          "thumbnail": "https://i.ytimg.com/vi/tHChmt_3234/hqdefault.jpg"
+          "title": "Dil Ne Ye Kaha Hai Dil Se - 8K Video | Dhadkan | Akshay Kumar, Shilpa Shetty, Suniel Shetty |",
+          "channel": "Ishtar Music",
+          "metrics": "503,702 views",
+          "url": "https://www.youtube.com/watch?v=RzssstsWx1U",
+          "thumbnail": "https://i.ytimg.com/vi/RzssstsWx1U/hqdefault.jpg"
         },
         {
           "title": "SPIRIT Pre-Teaser Reaction with @BnfTV || sanki reacts",
           "channel": "sanki reacts",
-          "metrics": "265,368 views",
+          "metrics": "272,375 views",
           "url": "https://www.youtube.com/watch?v=e19Wo-M59gM",
           "thumbnail": "https://i.ytimg.com/vi/e19Wo-M59gM/hqdefault.jpg"
         },
         {
-          "title": "WE BUILT THREE HOUSES FOR US 😍 CHALLENGE 🔥 | PULLOTHI",
-          "channel": "PULLOTHI",
-          "metrics": "363,759 views",
-          "url": "https://www.youtube.com/watch?v=Kgzecch5bBI",
-          "thumbnail": "https://i.ytimg.com/vi/Kgzecch5bBI/hqdefault.jpg"
+          "title": "Sheru Bhai Slapped Chhota Sheru - Sheru Bhai Life Simulator",
+          "channel": "Udgama Plays",
+          "metrics": "297,321 views",
+          "url": "https://www.youtube.com/watch?v=z1G2WSoYgbU",
+          "thumbnail": "https://i.ytimg.com/vi/z1G2WSoYgbU/hqdefault.jpg"
         },
         {
-          "title": "BANGAARU RAVANAMMA Lyrical | KAAKA | Megastar Chiranjeevi | Bobby Kolli | Thaman S | Faria | KVN",
-          "channel": "Zee Music South",
-          "metrics": "25,212,782 views",
-          "url": "https://www.youtube.com/watch?v=RaxaMp9rBS0",
-          "thumbnail": "https://i.ytimg.com/vi/RaxaMp9rBS0/hqdefault.jpg"
+          "title": "Dil Tote Tote Ho Gaya - Video Song | Bichhoo | Shweta Shetty, Hansraj Han | Bobby Deol, Rani M",
+          "channel": "T-Series Bollywood Classics",
+          "metrics": "973,339 views",
+          "url": "https://www.youtube.com/watch?v=tHChmt_3234",
+          "thumbnail": "https://i.ytimg.com/vi/tHChmt_3234/hqdefault.jpg"
         },
         {
           "title": "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Paidipally | Vishal Mishra | Dil Raju",
           "channel": "Dil Raju",
-          "metrics": "35,788,602 views",
+          "metrics": "35,894,819 views",
           "url": "https://www.youtube.com/watch?v=GYgYqnsIUnU",
           "thumbnail": "https://i.ytimg.com/vi/GYgYqnsIUnU/hqdefault.jpg"
         },
         {
-          "title": "New Evo Bizon is Worst 🫣 Tonde Gamer",
-          "channel": "Tonde Gamer",
-          "metrics": "2,760,221 views",
-          "url": "https://www.youtube.com/watch?v=vByT3juWGYQ",
-          "thumbnail": "https://i.ytimg.com/vi/vByT3juWGYQ/hqdefault.jpg"
-        },
-        {
-          "title": "#Video - ढोढ़ी पे दिया भूक भूक बरे | #Aashish Yadav, #Shweta Sargam | New #Magahi Song 2027",
-          "channel": "Melody Bhojpuri",
-          "metrics": "190,796 views",
-          "url": "https://www.youtube.com/watch?v=fcyb0zcC7TY",
-          "thumbnail": "https://i.ytimg.com/vi/fcyb0zcC7TY/hqdefault.jpg"
-        },
-        {
-          "title": "Jungle Book Adhyayam 1 Official Teaser | Aju Varghese | Arun Sagara | Sujin Dev | Saju Parthasarthy",
-          "channel": "GOODWILL ENTERTAINMENTS",
-          "metrics": "54,542 views",
-          "url": "https://www.youtube.com/watch?v=LITIHGcDMHE",
-          "thumbnail": "https://i.ytimg.com/vi/LITIHGcDMHE/hqdefault.jpg"
-        },
-        {
-          "title": "T1 SCRIMS WITH TEAM | BGMI LIVE @LoLzZzGaming",
-          "channel": "LoLzZz Gaming",
-          "metrics": "1,005,642 views",
-          "url": "https://www.youtube.com/watch?v=gPUakn5PAYo",
-          "thumbnail": "https://i.ytimg.com/vi/gPUakn5PAYo/hqdefault.jpg"
-        },
-        {
-          "title": "Rendu Hrudayalu",
-          "channel": "Vishal Mishra - Topic",
-          "metrics": "778,694 views",
-          "url": "https://www.youtube.com/watch?v=M8sADD-bLAU",
-          "thumbnail": "https://i.ytimg.com/vi/M8sADD-bLAU/hqdefault.jpg"
-        },
-        {
-          "title": "SPIRIT Pre-Teaser 2 Trailer | Glimpse | Prabhas | Sandeep  Reddy Vanga Self Fan Made Creation ",
-          "channel": "Clay Vines",
-          "metrics": "334,915 views",
-          "url": "https://www.youtube.com/watch?v=tvzPBUDao6A",
-          "thumbnail": "https://i.ytimg.com/vi/tvzPBUDao6A/hqdefault.jpg"
-        },
-        {
-          "title": "5 RAREST Scary Minecraft Mobs in Real Life!",
-          "channel": "Carry Depie",
-          "metrics": "1,532,105 views",
-          "url": "https://www.youtube.com/watch?v=DiDV0H8aZDo",
-          "thumbnail": "https://i.ytimg.com/vi/DiDV0H8aZDo/hqdefault.jpg"
-        },
-        {
-          "title": "Slipper Uchi Eddi Aale(Official Video) Pranjal Dahiya | Mandeep | Srishati | New Haryanvi Song 2027",
-          "channel": "Cult Music",
-          "metrics": "10,319,409 views",
-          "url": "https://www.youtube.com/watch?v=zv7kPRf10kA",
-          "thumbnail": "https://i.ytimg.com/vi/zv7kPRf10kA/hqdefault.jpg"
-        },
-        {
-          "title": "Not Krrish 4 Hrithik Roshan + Spirit Prabhas 3 Minute Trailer | Deeksha Sharma",
-          "channel": "Filmi Indian",
-          "metrics": "993,834 views",
-          "url": "https://www.youtube.com/watch?v=njehYwSkHTg",
-          "thumbnail": "https://i.ytimg.com/vi/njehYwSkHTg/hqdefault.jpg"
-        },
-        {
           "title": "Carry and Doorbin Become Fat and Got Kicked in Minecraft..",
           "channel": "Karry Kraft",
-          "metrics": "907,743 views",
+          "metrics": "973,425 views",
           "url": "https://www.youtube.com/watch?v=jBgY6qfU8bo",
           "thumbnail": "https://i.ytimg.com/vi/jBgY6qfU8bo/hqdefault.jpg"
         },
         {
-          "title": "New Year Party Mix 2027 | Non Stop Party Songs | Bollywood Songs | Party Songs Mashup | Dance Songs",
-          "channel": "Tips Official",
-          "metrics": "1,734,945 views",
-          "url": "https://www.youtube.com/watch?v=FwKLhOGE_B0",
-          "thumbnail": "https://i.ytimg.com/vi/FwKLhOGE_B0/hqdefault.jpg"
+          "title": "#Video | फिर से नहाए के परी | #Khesari Lal Yadav | #Shilpi Raj | Akanksha Puri | New Bhojpuri Song",
+          "channel": "Yashi Films",
+          "metrics": "6,148,359 views",
+          "url": "https://www.youtube.com/watch?v=3O8krIm-qNg",
+          "thumbnail": "https://i.ytimg.com/vi/3O8krIm-qNg/hqdefault.jpg"
         },
         {
-          "title": "THE LAST ELEVATOR – JAPANESE HORROR GAME 👻😱",
-          "channel": "Gaming Anup ",
-          "metrics": "3,922,189 views",
-          "url": "https://www.youtube.com/watch?v=q14Z3j1r9Jc",
-          "thumbnail": "https://i.ytimg.com/vi/q14Z3j1r9Jc/hqdefault.jpg"
+          "title": "Kurka - Trailer | KVN Presents | Natesh Hegde, Vijay Raghavendra, Avinash | Charan Raj |Ganesh Hegde",
+          "channel": "Lahari Music",
+          "metrics": "90,216 views",
+          "url": "https://www.youtube.com/watch?v=gFts40nPcZo",
+          "thumbnail": "https://i.ytimg.com/vi/gFts40nPcZo/hqdefault.jpg"
+        },
+        {
+          "title": "New Evo Bizon is Worst 🫣 Tonde Gamer",
+          "channel": "Tonde Gamer",
+          "metrics": "3,025,806 views",
+          "url": "https://www.youtube.com/watch?v=vByT3juWGYQ",
+          "thumbnail": "https://i.ytimg.com/vi/vByT3juWGYQ/hqdefault.jpg"
+        },
+        {
+          "title": "Rendu Hrudayalu",
+          "channel": "Vishal Mishra - Topic",
+          "metrics": "928,605 views",
+          "url": "https://www.youtube.com/watch?v=M8sADD-bLAU",
+          "thumbnail": "https://i.ytimg.com/vi/M8sADD-bLAU/hqdefault.jpg"
+        },
+        {
+          "title": "Bayaan | Official Trailer | Hindi Zee 5 Original | Huma Qureshi, Chandrachur Singh | Pre 8 Jan 2027",
+          "channel": "Zee 5",
+          "metrics": "1,720,194 views",
+          "url": "https://www.youtube.com/watch?v=y23_3JTORpE",
+          "thumbnail": "https://i.ytimg.com/vi/y23_3JTORpE/hqdefault.jpg"
+        },
+        {
+          "title": "Angle vs Demon Mob Battle In Minecraft...",
+          "channel": "MrAlpha",
+          "metrics": "1,103,221 views",
+          "url": "https://www.youtube.com/watch?v=lwOPlTu6xas",
+          "thumbnail": "https://i.ytimg.com/vi/lwOPlTu6xas/hqdefault.jpg"
+        },
+        {
+          "title": "Voy Voy - January 12 Vidudula | Venkatesh | Kalyan Ram | Keerthy | Kriti |Anil Ravipudi |GV Prakash",
+          "channel": "Zee Music South",
+          "metrics": "8,373,678 views",
+          "url": "https://www.youtube.com/watch?v=6f4YPnFTOlQ",
+          "thumbnail": "https://i.ytimg.com/vi/6f4YPnFTOlQ/hqdefault.jpg"
+        },
+        {
+          "title": "ఇదేం టీజర్ రా బాబూ! Spirit Pre Teaser Hidden Details Telugu",
+          "channel": "my name is Vedic",
+          "metrics": "40,609 views",
+          "url": "https://www.youtube.com/watch?v=eadYNdHnczg",
+          "thumbnail": "https://i.ytimg.com/vi/eadYNdHnczg/hqdefault.jpg"
+        },
+        {
+          "title": "GTA 5 LIVE  #live #short #shortlive #gta5 #gaming",
+          "channel": "ANURAG IS LIVE",
+          "metrics": "1,159,575 views",
+          "url": "https://www.youtube.com/watch?v=a5tqLx8wbIg",
+          "thumbnail": "https://i.ytimg.com/vi/a5tqLx8wbIg/hqdefault.jpg"
         },
         {
           "title": "Saajan Saajan (Trending Version)",
           "channel": "Alka Yagnik - Topic",
-          "metrics": "109,501 views",
+          "metrics": "148,672 views",
           "url": "https://www.youtube.com/watch?v=7s1PHSAEpsM",
           "thumbnail": "https://i.ytimg.com/vi/7s1PHSAEpsM/hqdefault.jpg"
         },
         {
           "title": "NEW Year, NEW Evo Gun",
           "channel": "SATVIK",
-          "metrics": "1,271,178 views",
+          "metrics": "1,341,139 views",
           "url": "https://www.youtube.com/watch?v=OrP3v8EhMIQ",
           "thumbnail": "https://i.ytimg.com/vi/OrP3v8EhMIQ/hqdefault.jpg"
         },
         {
-          "title": "New Year 2027 Special Song 🎉 | नया साल के धमाका | Tuntun Yadav | New Bhojpuri Song 2027",
-          "channel": "SKR Record",
-          "metrics": "907,344 views",
-          "url": "https://www.youtube.com/watch?v=Qcygs9rEtyo",
-          "thumbnail": "https://i.ytimg.com/vi/Qcygs9rEtyo/hqdefault.jpg"
-        },
-        {
-          "title": "Angle vs Demon Mob Battle In Minecraft...",
-          "channel": "MrAlpha",
-          "metrics": "1,026,793 views",
-          "url": "https://www.youtube.com/watch?v=lwOPlTu6xas",
-          "thumbnail": "https://i.ytimg.com/vi/lwOPlTu6xas/hqdefault.jpg"
-        },
-        {
-          "title": "Dil Ne Ye Kaha Hai Dil Se - 8K Video | Dhadkan | Akshay Kumar, Shilpa Shetty, Suniel Shetty |",
-          "channel": "Ishtar Music",
-          "metrics": "384,761 views",
-          "url": "https://www.youtube.com/watch?v=RzssstsWx1U",
-          "thumbnail": "https://i.ytimg.com/vi/RzssstsWx1U/hqdefault.jpg"
-        },
-        {
-          "title": "WHO'S NEXT? 😈 FULL MAP CUSTOM LIVE | RIOT FF LIVE",
-          "channel": "RIOT FF",
-          "metrics": "1,224,850 views",
-          "url": "https://www.youtube.com/watch?v=PyE6-2VAUNk",
-          "thumbnail": "https://i.ytimg.com/vi/PyE6-2VAUNk/hqdefault.jpg"
-        },
-        {
-          "title": "Seet Lehar (Lyrical Video) - Filmy ft. Tanu Rawat | Haryanvi Song | Real Music",
-          "channel": "Real Music",
-          "metrics": "220,736 views",
-          "url": "https://www.youtube.com/watch?v=24hiden_eCk",
-          "thumbnail": "https://i.ytimg.com/vi/24hiden_eCk/hqdefault.jpg"
+          "title": "#Video - ढोढ़ी पे दिया भूक भूक बरे | #Aashish Yadav, #Shweta Sargam | New #Magahi Song 2027",
+          "channel": "Melody Bhojpuri",
+          "metrics": "206,479 views",
+          "url": "https://www.youtube.com/watch?v=fcyb0zcC7TY",
+          "thumbnail": "https://i.ytimg.com/vi/fcyb0zcC7TY/hqdefault.jpg"
         },
         {
           "title": "$10,000 Every Bank You Rob",
           "channel": "MrBeast Gaming",
-          "metrics": "19,082,448 views",
+          "metrics": "20,594,869 views",
           "url": "https://www.youtube.com/watch?v=GJCMYGD3Spk",
           "thumbnail": "https://i.ytimg.com/vi/GJCMYGD3Spk/hqdefault.jpg"
         },
         {
-          "title": "Happy New Year Song 2027 | 1 January 2027 | Sannu Kumar | Naya Sal Ke Gana | Naya Sal Ka Gana | Dj",
-          "channel": "Sannu Kumar",
-          "metrics": "772,451 views",
-          "url": "https://www.youtube.com/watch?v=uJ60Xm44OEs",
-          "thumbnail": "https://i.ytimg.com/vi/uJ60Xm44OEs/hqdefault.jpg"
+          "title": "New Year Party Mix 2027 | Non Stop Party Songs | Bollywood Songs | Party Songs Mashup | Dance Songs",
+          "channel": "Tips Official",
+          "metrics": "1,770,182 views",
+          "url": "https://www.youtube.com/watch?v=FwKLhOGE_B0",
+          "thumbnail": "https://i.ytimg.com/vi/FwKLhOGE_B0/hqdefault.jpg"
         },
         {
-          "title": "GTA 5 LIVE 🔴 #live #shorts #shortsfeed",
-          "channel": "Hear Is Live",
-          "metrics": "1,493,797 views",
-          "url": "https://www.youtube.com/watch?v=4fze2jpWtgE",
-          "thumbnail": "https://i.ytimg.com/vi/4fze2jpWtgE/hqdefault.jpg"
+          "title": "T1 SCRIMS WITH TEAM | BGMI LIVE @LoLzZzGaming",
+          "channel": "LoLzZz Gaming",
+          "metrics": "1,034,568 views",
+          "url": "https://www.youtube.com/watch?v=gPUakn5PAYo",
+          "thumbnail": "https://i.ytimg.com/vi/gPUakn5PAYo/hqdefault.jpg"
+        },
+        {
+          "title": "New Year 2027 Special Song 🎉 | नया साल के धमाका | Tuntun Yadav | New Bhojpuri Song 2027",
+          "channel": "SKR Record",
+          "metrics": "913,322 views",
+          "url": "https://www.youtube.com/watch?v=Qcygs9rEtyo",
+          "thumbnail": "https://i.ytimg.com/vi/Qcygs9rEtyo/hqdefault.jpg"
+        },
+        {
+          "title": "5 RAREST Scary Minecraft Mobs in Real Life!",
+          "channel": "Carry Depie",
+          "metrics": "1,574,041 views",
+          "url": "https://www.youtube.com/watch?v=DiDV0H8aZDo",
+          "thumbnail": "https://i.ytimg.com/vi/DiDV0H8aZDo/hqdefault.jpg"
         },
         {
           "title": "Golmaal 5: Rehja Re 2.0 (Song) | Ajay,Akshay,Arshad,Tusshar,Kunal,Shreyas,Sharman | Rohit Shetty",
           "channel": "T-Series",
-          "metrics": "20,448,041 views",
+          "metrics": "20,791,101 views",
           "url": "https://www.youtube.com/watch?v=Tc_PEJWuqr0",
           "thumbnail": "https://i.ytimg.com/vi/Tc_PEJWuqr0/hqdefault.jpg"
         },
         {
-          "title": "GTA 5 LIVE #gta5 #shortsfeed #viral ‪#AvijayGaming #gta6",
-          "channel": "Avijay Gaming",
-          "metrics": "2,370,976 views",
-          "url": "https://www.youtube.com/watch?v=-ooXNGrheSg",
-          "thumbnail": "https://i.ytimg.com/vi/-ooXNGrheSg/hqdefault.jpg"
+          "title": "TROLLING JACK IN HORROR ONE BLOCK 😱| ROBLOX",
+          "channel": "NotGamerFleet",
+          "metrics": "1,092,343 views",
+          "url": "https://www.youtube.com/watch?v=tMvbESRToU0",
+          "thumbnail": "https://i.ytimg.com/vi/tMvbESRToU0/hqdefault.jpg"
         },
         {
           "title": "Dil Pardesi Ho Gaya (Trending Version)",
           "channel": "Lata Mangeshkar - Topic",
-          "metrics": "524,642 views",
+          "metrics": "575,889 views",
           "url": "https://www.youtube.com/watch?v=WWzkno12s70",
           "thumbnail": "https://i.ytimg.com/vi/WWzkno12s70/hqdefault.jpg"
         },
         {
-          "title": "HE IS NOT HUMAN IN ROBLOX ANAMOLY SCHOOL ROBLOX !!",
-          "channel": "Shivang Mini",
-          "metrics": "893,695 views",
-          "url": "https://www.youtube.com/watch?v=5TwSAPAdX6c",
-          "thumbnail": "https://i.ytimg.com/vi/5TwSAPAdX6c/hqdefault.jpg"
+          "title": "THE LAST ELEVATOR – JAPANESE HORROR GAME 👻😱",
+          "channel": "Gaming Anup ",
+          "metrics": "3,912,900 views",
+          "url": "https://www.youtube.com/watch?v=q14Z3j1r9Jc",
+          "thumbnail": "https://i.ytimg.com/vi/q14Z3j1r9Jc/hqdefault.jpg"
         },
         {
-          "title": "#Video | Power Star #Pawan Singh | नथुनी बेच के - Nathuni Bech Ke | #Akanksha Puri | Shivani Singh",
-          "channel": "A R Movies",
-          "metrics": "223,019 views",
-          "url": "https://www.youtube.com/watch?v=HkeNuGGE2Co",
-          "thumbnail": "https://i.ytimg.com/vi/HkeNuGGE2Co/hqdefault.jpg"
+          "title": "New Song 2027 | New Hindi Song | Tere Ishq Ki Sazaa | Emran Hashmi | Kriti Sanon | New Song",
+          "channel": "Prakash Jojawar",
+          "metrics": "787,756 views",
+          "url": "https://www.youtube.com/watch?v=kE3pavHPJdk",
+          "thumbnail": "https://i.ytimg.com/vi/kE3pavHPJdk/hqdefault.jpg"
+        },
+        {
+          "title": "I PLAYED SECRET OWNERS ONLY ADMIN ABUSE IN STEAL AN EGG ROBLOX !!",
+          "channel": "Shivang Mini",
+          "metrics": "673,860 views",
+          "url": "https://www.youtube.com/watch?v=mXcnSe1Zg34",
+          "thumbnail": "https://i.ytimg.com/vi/mXcnSe1Zg34/hqdefault.jpg"
+        },
+        {
+          "title": "EMIWAY BANTAI - MARFA | PROD BY. MEMAX | OFFICIAL MUSIC VIDEO",
+          "channel": "Emiway Bantai",
+          "metrics": "3,254,268 views",
+          "url": "https://www.youtube.com/watch?v=9nSxt3Oi7gI",
+          "thumbnail": "https://i.ytimg.com/vi/9nSxt3Oi7gI/hqdefault.jpg"
+        },
+        {
+          "title": "GTA 5 LIVE #gta5 #shortsfeed #viral ‪#AvijayGaming #gta6",
+          "channel": "Avijay Gaming",
+          "metrics": "2,059,632 views",
+          "url": "https://www.youtube.com/watch?v=O2x3Pc2Hf84",
+          "thumbnail": "https://i.ytimg.com/vi/O2x3Pc2Hf84/hqdefault.jpg"
+        },
+        {
+          "title": "Seet Lehar (Lyrical Video) - Filmy ft. Tanu Rawat | Haryanvi Song | Real Music",
+          "channel": "Real Music",
+          "metrics": "259,889 views",
+          "url": "https://www.youtube.com/watch?v=24hiden_eCk",
+          "thumbnail": "https://i.ytimg.com/vi/24hiden_eCk/hqdefault.jpg"
         }
       ]
     },
@@ -710,345 +696,338 @@
         {
           "title": "Do You Love Me Like A Dog | Love & War | Alia Bhatt, Vicky Kaushal, Sanjay Leela Bhansali, Sunidhi C",
           "channel": "Saregama Music",
-          "metrics": "11,724,001 views",
+          "metrics": "22,275,533 views",
           "url": "https://www.youtube.com/watch?v=QP9H4xAa4ro",
           "thumbnail": "https://i.ytimg.com/vi/QP9H4xAa4ro/hqdefault.jpg"
         },
         {
-          "title": "Ahsoka Season 2 | Official Trailer | Streaming January 20 on Disney+",
-          "channel": "Star Wars",
-          "metrics": "3,271,498 views",
-          "url": "https://www.youtube.com/watch?v=fxsU7IsaJm0",
-          "thumbnail": "https://i.ytimg.com/vi/fxsU7IsaJm0/hqdefault.jpg"
+          "title": "Garten of Banban: Last Ticket to the Abyss - Official Trailer",
+          "channel": "Euphoric Brothers",
+          "metrics": "557,394 views",
+          "url": "https://www.youtube.com/watch?v=s9sGcpSH1SI",
+          "thumbnail": "https://i.ytimg.com/vi/s9sGcpSH1SI/hqdefault.jpg"
         },
         {
-          "title": "CHESS SPEEDRUN FROM 100 to 2000 (Episode 1)",
-          "channel": "GothamChess",
-          "metrics": "3,157,528 views",
-          "url": "https://www.youtube.com/watch?v=y2NsgsVaFic",
-          "thumbnail": "https://i.ytimg.com/vi/y2NsgsVaFic/hqdefault.jpg"
-        },
-        {
-          "title": "RA (Real Artillery) - Wrap Up 2026 [Music Video] | GRM Daily",
-          "channel": "GRM Daily",
-          "metrics": "142,421 views",
-          "url": "https://www.youtube.com/watch?v=5-7lYwyTVN4",
-          "thumbnail": "https://i.ytimg.com/vi/5-7lYwyTVN4/hqdefault.jpg"
-        },
-        {
-          "title": "Silver Palace | Red Rose Character Trailer - Until Death Draws the Curtain",
-          "channel": "Silver Palace",
-          "metrics": "847,557 views",
-          "url": "https://www.youtube.com/watch?v=Vhm2PCC8IAQ",
-          "thumbnail": "https://i.ytimg.com/vi/Vhm2PCC8IAQ/hqdefault.jpg"
-        },
-        {
-          "title": "SPEED RUNNING TO 800 ELO",
-          "channel": "Jynxzi",
-          "metrics": "1,680,671 views",
-          "url": "https://www.youtube.com/watch?v=lltZxSP8hto",
-          "thumbnail": "https://i.ytimg.com/vi/lltZxSP8hto/hqdefault.jpg"
-        },
-        {
-          "title": "Tun Jotha - Video | Nikitha | Mamitha Baiju, Anamika | @SaiAbhyankkar | The Alpha Unit | PR Show",
-          "channel": "Think Music India",
-          "metrics": "12,483,145 views",
-          "url": "https://www.youtube.com/watch?v=ltvCiW_BGyU",
-          "thumbnail": "https://i.ytimg.com/vi/ltvCiW_BGyU/hqdefault.jpg"
-        },
-        {
-          "title": "Ahsoka Season 2 Trailer Reaction and BREAKDOWN",
-          "channel": "Star Wars Theory",
-          "metrics": "150,613 views",
-          "url": "https://www.youtube.com/watch?v=7efluElb2sY",
-          "thumbnail": "https://i.ytimg.com/vi/7efluElb2sY/hqdefault.jpg"
-        },
-        {
-          "title": "Finding Abandoned Castle on Private Island",
-          "channel": "Hudson's Playground Gaming",
-          "metrics": "218,177 views",
-          "url": "https://www.youtube.com/watch?v=jOvoUDNkJG8",
-          "thumbnail": "https://i.ytimg.com/vi/jOvoUDNkJG8/hqdefault.jpg"
+          "title": "FIRST BRAWL TALK OF 2027!",
+          "channel": "Brawl Stars",
+          "metrics": "3,457,410 views",
+          "url": "https://www.youtube.com/watch?v=Ith_3fpEqHk",
+          "thumbnail": "https://i.ytimg.com/vi/Ith_3fpEqHk/hqdefault.jpg"
         },
         {
           "title": "Lee Know \"Phone Me (Feat. PENOMECO)\" M/V Teaser",
           "channel": "JYP Entertainment",
-          "metrics": "422,984 views",
+          "metrics": "810,267 views",
           "url": "https://www.youtube.com/watch?v=f7pMLNFkZTg",
           "thumbnail": "https://i.ytimg.com/vi/f7pMLNFkZTg/hqdefault.jpg"
         },
         {
-          "title": "ANAKIN SKYWALKER & The Mortis Gods! Ahsoka Season 2 Trailer",
-          "channel": "Emergency Awesome",
-          "metrics": "172,944 views",
-          "url": "https://www.youtube.com/watch?v=6B40FrfQKXs",
-          "thumbnail": "https://i.ytimg.com/vi/6B40FrfQKXs/hqdefault.jpg"
+          "title": "I REACTED to Garten of Banban 9 Official Trailer (It’s Insane!)",
+          "channel": "Thinknoodles",
+          "metrics": "101,229 views",
+          "url": "https://www.youtube.com/watch?v=iyO6mF5HeS4",
+          "thumbnail": "https://i.ytimg.com/vi/iyO6mF5HeS4/hqdefault.jpg"
         },
         {
-          "title": "I Became A Teacher In Roblox..",
-          "channel": "Foltyn",
-          "metrics": "839,956 views",
-          "url": "https://www.youtube.com/watch?v=lbtpRQoWEng",
-          "thumbnail": "https://i.ytimg.com/vi/lbtpRQoWEng/hqdefault.jpg"
+          "title": "We Built a SECRET BASE Inside a TOILET in Minecraft...",
+          "channel": "TechyCraft",
+          "metrics": "387,438 views",
+          "url": "https://www.youtube.com/watch?v=9jYoykONTFI",
+          "thumbnail": "https://i.ytimg.com/vi/9jYoykONTFI/hqdefault.jpg"
         },
         {
-          "title": "SPIRIT Pre-Teaser (Telugu): Rendu Hrudayalu | Prabhas, Triptii | Sandeep R Vanga |Bhushan K|Vishal M",
-          "channel": "T-Series Telugu",
-          "metrics": "26,005,809 views",
-          "url": "https://www.youtube.com/watch?v=oNDlHQ0JIcQ",
-          "thumbnail": "https://i.ytimg.com/vi/oNDlHQ0JIcQ/hqdefault.jpg"
+          "title": "RA (Real Artillery) - Wrap Up 2026 [Music Video] | GRM Daily",
+          "channel": "GRM Daily",
+          "metrics": "169,739 views",
+          "url": "https://www.youtube.com/watch?v=5-7lYwyTVN4",
+          "thumbnail": "https://i.ytimg.com/vi/5-7lYwyTVN4/hqdefault.jpg"
         },
         {
-          "title": "HOLY. FINAL AHSOKA TRAILER FULL BREAKDOWN",
-          "channel": "EckhartsLadder",
-          "metrics": "160,304 views",
-          "url": "https://www.youtube.com/watch?v=YEdzKs1okEE",
-          "thumbnail": "https://i.ytimg.com/vi/YEdzKs1okEE/hqdefault.jpg"
+          "title": "Ahsoka Season 2 | Official Trailer | Streaming January 20 on Disney+",
+          "channel": "Star Wars",
+          "metrics": "3,410,399 views",
+          "url": "https://www.youtube.com/watch?v=fxsU7IsaJm0",
+          "thumbnail": "https://i.ytimg.com/vi/fxsU7IsaJm0/hqdefault.jpg"
+        },
+        {
+          "title": "U.S. and Israel Attack Iran - LIVE Breaking News Coverage & War Updates",
+          "channel": "Agenda-Free TV",
+          "metrics": "997,299 views",
+          "url": "https://www.youtube.com/watch?v=JRQ1owP190Q",
+          "thumbnail": "https://i.ytimg.com/vi/JRQ1owP190Q/hqdefault.jpg"
+        },
+        {
+          "title": "[BDAY Project] 성인식",
+          "channel": "CORTIS",
+          "metrics": "848,738 views",
+          "url": "https://www.youtube.com/watch?v=Xt1vs5dGZ7E",
+          "thumbnail": "https://i.ytimg.com/vi/Xt1vs5dGZ7E/hqdefault.jpg"
+        },
+        {
+          "title": "The Mimic - Rage Chapter 2 Trailer",
+          "channel": "CTStudios",
+          "metrics": "98,901 views",
+          "url": "https://www.youtube.com/watch?v=Of1l6A4jpbU",
+          "thumbnail": "https://i.ytimg.com/vi/Of1l6A4jpbU/hqdefault.jpg"
+        },
+        {
+          "title": "I Became The PRESIDENT in Roblox...",
+          "channel": "More Techy",
+          "metrics": "232,737 views",
+          "url": "https://www.youtube.com/watch?v=rCYbL0aYTJo",
+          "thumbnail": "https://i.ytimg.com/vi/rCYbL0aYTJo/hqdefault.jpg"
+        },
+        {
+          "title": "Tun Jotha - Video | Nikitha | Mamitha Baiju, Anamika | @SaiAbhyankkar | The Alpha Unit | PR Show",
+          "channel": "Think Music India",
+          "metrics": "15,013,605 views",
+          "url": "https://www.youtube.com/watch?v=ltvCiW_BGyU",
+          "thumbnail": "https://i.ytimg.com/vi/ltvCiW_BGyU/hqdefault.jpg"
+        },
+        {
+          "title": "RUN MONSTER RUN | Ep. 3 Trailer",
+          "channel": "Run Monster Run",
+          "metrics": "201,764 views",
+          "url": "https://www.youtube.com/watch?v=pu3oXvEPnG0",
+          "thumbnail": "https://i.ytimg.com/vi/pu3oXvEPnG0/hqdefault.jpg"
+        },
+        {
+          "title": "CHESS SPEEDRUN FROM 100 to 2000 (Episode 1)",
+          "channel": "GothamChess",
+          "metrics": "4,077,111 views",
+          "url": "https://www.youtube.com/watch?v=y2NsgsVaFic",
+          "thumbnail": "https://i.ytimg.com/vi/y2NsgsVaFic/hqdefault.jpg"
         },
         {
           "title": "JADE - Angel Of My Dreams (New Year's Rockin' Eve 2027)",
           "channel": "JADEVEVO",
-          "metrics": "314,512 views",
+          "metrics": "409,966 views",
           "url": "https://www.youtube.com/watch?v=wjSUeoT6UgQ",
           "thumbnail": "https://i.ytimg.com/vi/wjSUeoT6UgQ/hqdefault.jpg"
         },
         {
-          "title": "AHSOKA DEEZ NUTS – Ahsoka Season 2 Official Trailer FNT REACTION",
-          "channel": "Nerdrotic Daily",
-          "metrics": "56,128 views",
-          "url": "https://www.youtube.com/watch?v=i_qIIzpK61w",
-          "thumbnail": "https://i.ytimg.com/vi/i_qIIzpK61w/hqdefault.jpg"
+          "title": "Silver Palace | Red Rose Character Trailer - Until Death Draws the Curtain",
+          "channel": "Silver Palace",
+          "metrics": "1,049,279 views",
+          "url": "https://www.youtube.com/watch?v=Vhm2PCC8IAQ",
+          "thumbnail": "https://i.ytimg.com/vi/Vhm2PCC8IAQ/hqdefault.jpg"
         },
         {
-          "title": "ROBLOX THATS NOT AUNTIE…",
-          "channel": "Techys",
-          "metrics": "836,871 views",
-          "url": "https://www.youtube.com/watch?v=RoyE9AezTF4",
-          "thumbnail": "https://i.ytimg.com/vi/RoyE9AezTF4/hqdefault.jpg"
-        },
-        {
-          "title": "BOOTER BEE X LEF - INTERNATIONAL [Official Video] ",
-          "channel": "Booter Bee",
-          "metrics": "49,171 views",
-          "url": "https://www.youtube.com/watch?v=veyzSeXzYjY",
-          "thumbnail": "https://i.ytimg.com/vi/veyzSeXzYjY/hqdefault.jpg"
-        },
-        {
-          "title": "Introducing Princess University | Official Trailer",
-          "channel": "Alana Lintao",
-          "metrics": "157,602 views",
-          "url": "https://www.youtube.com/watch?v=QXDXPbAZjYA",
-          "thumbnail": "https://i.ytimg.com/vi/QXDXPbAZjYA/hqdefault.jpg"
-        },
-        {
-          "title": "SIDECRAFT CHAOS MODE",
-          "channel": "MoreSidemen",
-          "metrics": "1,506,751 views",
-          "url": "https://www.youtube.com/watch?v=wJUOKD9Yang",
-          "thumbnail": "https://i.ytimg.com/vi/wJUOKD9Yang/hqdefault.jpg"
-        },
-        {
-          "title": "New Years Music Playlist ✨ 2027 Mix 🎉 Party Music",
-          "channel": "Sweet Treats",
-          "metrics": "1,762,788 views",
-          "url": "https://www.youtube.com/watch?v=YmdV7IW8VkM",
-          "thumbnail": "https://i.ytimg.com/vi/YmdV7IW8VkM/hqdefault.jpg"
-        },
-        {
-          "title": "Star Wars Ahsoka Season 2 | Official Extended Trailer | Disney+",
-          "channel": "Star Wars Coffee",
-          "metrics": "198,148 views",
-          "url": "https://www.youtube.com/watch?v=sOw8hL-19FM",
-          "thumbnail": "https://i.ytimg.com/vi/sOw8hL-19FM/hqdefault.jpg"
-        },
-        {
-          "title": "I Entered A Duo Hunger Games Tournament With Ludwig…",
-          "channel": "Joe Bart Games",
-          "metrics": "745,921 views",
-          "url": "https://www.youtube.com/watch?v=c9uMUSSrTpc",
-          "thumbnail": "https://i.ytimg.com/vi/c9uMUSSrTpc/hqdefault.jpg"
-        },
-        {
-          "title": "MEEKZ - PIGGY BANK",
-          "channel": "MEEKZ",
-          "metrics": "20,075 views",
-          "url": "https://www.youtube.com/watch?v=MeZo4D2IlBc",
-          "thumbnail": "https://i.ytimg.com/vi/MeZo4D2IlBc/hqdefault.jpg"
-        },
-        {
-          "title": "Harry Potter and the Philosopher’s Stone | Nimbus 2000 & Wingardium Leviosa – New Footage",
-          "channel": "The Seventh Door",
-          "metrics": "103,257 views",
-          "url": "https://www.youtube.com/watch?v=rSO003mujZY",
-          "thumbnail": "https://i.ytimg.com/vi/rSO003mujZY/hqdefault.jpg"
-        },
-        {
-          "title": "🔴LIVE | ESCAPE FROM BUNGUS | CLOAKZY X JOHN | NEW MAP/NEW BOSS | NEW YEAR NEW PEANUT | #BUNGULATE",
-          "channel": "TheBurntPeanut",
-          "metrics": "1,242,580 views",
-          "url": "https://www.youtube.com/watch?v=yga38WaQ0-M",
-          "thumbnail": "https://i.ytimg.com/vi/yga38WaQ0-M/hqdefault.jpg"
+          "title": "MARKIPLIER MEASURES UP | Size it Up",
+          "channel": "Markiplier",
+          "metrics": "396,296 views",
+          "url": "https://www.youtube.com/watch?v=tgcUHDWRS10",
+          "thumbnail": "https://i.ytimg.com/vi/tgcUHDWRS10/hqdefault.jpg"
         },
         {
           "title": "BAILEY X WOOYOUNG (ATEEZ) - ‘I Need A Girl’ DANCE PRACTICE VIDEO | MBC 가요대제전 VER.",
           "channel": "ALLDAY PROJECT",
-          "metrics": "418,968 views",
+          "metrics": "792,786 views",
           "url": "https://www.youtube.com/watch?v=mjnHxxLvbkA",
           "thumbnail": "https://i.ytimg.com/vi/mjnHxxLvbkA/hqdefault.jpg"
         },
         {
-          "title": "RIDING THE MOON | Moon Sweepers - Part 2",
-          "channel": "Markiplier",
-          "metrics": "1,144,201 views",
-          "url": "https://www.youtube.com/watch?v=-Hq69UW8nBc",
-          "thumbnail": "https://i.ytimg.com/vi/-Hq69UW8nBc/hqdefault.jpg"
+          "title": "Danganronpa 2x2 Character Trailer: Details You Missed",
+          "channel": "Weeby Newz",
+          "metrics": "11,446 views",
+          "url": "https://www.youtube.com/watch?v=FLcww6v8OJ0",
+          "thumbnail": "https://i.ytimg.com/vi/FLcww6v8OJ0/hqdefault.jpg"
+        },
+        {
+          "title": "Minecraft, But You Can Trip Over A Pixel…",
+          "channel": "PrestonPlayz",
+          "metrics": "157,635 views",
+          "url": "https://www.youtube.com/watch?v=8PrPxFlc0wo",
+          "thumbnail": "https://i.ytimg.com/vi/8PrPxFlc0wo/hqdefault.jpg"
+        },
+        {
+          "title": "SPIRIT Pre-Teaser (Telugu): Rendu Hrudayalu | Prabhas, Triptii | Sandeep R Vanga |Bhushan K|Vishal M",
+          "channel": "T-Series Telugu",
+          "metrics": "28,441,141 views",
+          "url": "https://www.youtube.com/watch?v=oNDlHQ0JIcQ",
+          "thumbnail": "https://i.ytimg.com/vi/oNDlHQ0JIcQ/hqdefault.jpg"
+        },
+        {
+          "title": "ANAKIN SKYWALKER & The Mortis Gods! Ahsoka Season 2 Trailer",
+          "channel": "Emergency Awesome",
+          "metrics": "217,464 views",
+          "url": "https://www.youtube.com/watch?v=6B40FrfQKXs",
+          "thumbnail": "https://i.ytimg.com/vi/6B40FrfQKXs/hqdefault.jpg"
+        },
+        {
+          "title": "Finding Abandoned Castle on Private Island",
+          "channel": "Hudson's Playground Gaming",
+          "metrics": "342,409 views",
+          "url": "https://www.youtube.com/watch?v=jOvoUDNkJG8",
+          "thumbnail": "https://i.ytimg.com/vi/jOvoUDNkJG8/hqdefault.jpg"
+        },
+        {
+          "title": "Ashe - Stop The Wedding! (Lyrics)",
+          "channel": "Luna Dalaga",
+          "metrics": "207,360 views",
+          "url": "https://www.youtube.com/watch?v=t9FVoEkaCjc",
+          "thumbnail": "https://i.ytimg.com/vi/t9FVoEkaCjc/hqdefault.jpg"
+        },
+        {
+          "title": "Harry Potter and the Philosopher’s Stone | Nimbus 2000 & Wingardium Leviosa – New Footage",
+          "channel": "The Seventh Door",
+          "metrics": "270,415 views",
+          "url": "https://www.youtube.com/watch?v=rSO003mujZY",
+          "thumbnail": "https://i.ytimg.com/vi/rSO003mujZY/hqdefault.jpg"
+        },
+        {
+          "title": "My Friends Trapped me in the VOID, So I Got Revenge",
+          "channel": "Dash",
+          "metrics": "149,708 views",
+          "url": "https://www.youtube.com/watch?v=gIFdSzxFm90",
+          "thumbnail": "https://i.ytimg.com/vi/gIFdSzxFm90/hqdefault.jpg"
+        },
+        {
+          "title": "BOOTER BEE X LEF - INTERNATIONAL [Official Video] ",
+          "channel": "Booter Bee",
+          "metrics": "63,812 views",
+          "url": "https://www.youtube.com/watch?v=veyzSeXzYjY",
+          "thumbnail": "https://i.ytimg.com/vi/veyzSeXzYjY/hqdefault.jpg"
+        },
+        {
+          "title": "10 Secrets You MISSED in the NEW Garten of BanBan 9 Official Trailer!",
+          "channel": "Gaming Time",
+          "metrics": "35,643 views",
+          "url": "https://www.youtube.com/watch?v=7fitanoTo_s",
+          "thumbnail": "https://i.ytimg.com/vi/7fitanoTo_s/hqdefault.jpg"
+        },
+        {
+          "title": "MEEKZ - PIGGY BANK 🐷🏦",
+          "channel": "MEEKZ",
+          "metrics": "27,058 views",
+          "url": "https://www.youtube.com/watch?v=MeZo4D2IlBc",
+          "thumbnail": "https://i.ytimg.com/vi/MeZo4D2IlBc/hqdefault.jpg"
+        },
+        {
+          "title": "Ahsoka Season 2 Trailer Reaction and BREAKDOWN",
+          "channel": "Star Wars Theory",
+          "metrics": "174,123 views",
+          "url": "https://www.youtube.com/watch?v=7efluElb2sY",
+          "thumbnail": "https://i.ytimg.com/vi/7efluElb2sY/hqdefault.jpg"
+        },
+        {
+          "title": "How One YouTuber Fooled the Entire Internet",
+          "channel": "Ludwin",
+          "metrics": "287,727 views",
+          "url": "https://www.youtube.com/watch?v=uGVMRyutOb8",
+          "thumbnail": "https://i.ytimg.com/vi/uGVMRyutOb8/hqdefault.jpg"
         },
         {
           "title": "music all over her body (choir version) ",
           "channel": "Finn Askew",
-          "metrics": "77,718 views",
+          "metrics": "99,785 views",
           "url": "https://www.youtube.com/watch?v=TzL45niXS0E",
           "thumbnail": "https://i.ytimg.com/vi/TzL45niXS0E/hqdefault.jpg"
         },
         {
-          "title": "I Takeover Manchester United for 10 Seasons...",
-          "channel": "S2G",
-          "metrics": "791,374 views",
-          "url": "https://www.youtube.com/watch?v=00na3wjzecI",
-          "thumbnail": "https://i.ytimg.com/vi/00na3wjzecI/hqdefault.jpg"
+          "title": "AHSOKA DEEZ NUTS – Ahsoka Season 2 Official Trailer FNT REACTION",
+          "channel": "Nerdrotic Daily",
+          "metrics": "72,138 views",
+          "url": "https://www.youtube.com/watch?v=i_qIIzpK61w",
+          "thumbnail": "https://i.ytimg.com/vi/i_qIIzpK61w/hqdefault.jpg"
         },
         {
-          "title": "Intence, Cash Code - 2027 (Official Music Video)",
-          "channel": "IntenceVEVO",
-          "metrics": "267,078 views",
-          "url": "https://www.youtube.com/watch?v=GUYTlcOK__Y",
-          "thumbnail": "https://i.ytimg.com/vi/GUYTlcOK__Y/hqdefault.jpg"
+          "title": "New Years Music Playlist ✨ 2027 Mix 🎉 Party Music",
+          "channel": "Sweet Treats",
+          "metrics": "1,769,935 views",
+          "url": "https://www.youtube.com/watch?v=YmdV7IW8VkM",
+          "thumbnail": "https://i.ytimg.com/vi/YmdV7IW8VkM/hqdefault.jpg"
         },
         {
-          "title": "The Summer Of 94…",
-          "channel": "CaseOh",
-          "metrics": "786,804 views",
-          "url": "https://www.youtube.com/watch?v=CnZ5W8fycAc",
-          "thumbnail": "https://i.ytimg.com/vi/CnZ5W8fycAc/hqdefault.jpg"
+          "title": "HOLY. FINAL AHSOKA TRAILER FULL BREAKDOWN",
+          "channel": "EckhartsLadder",
+          "metrics": "195,947 views",
+          "url": "https://www.youtube.com/watch?v=YEdzKs1okEE",
+          "thumbnail": "https://i.ytimg.com/vi/YEdzKs1okEE/hqdefault.jpg"
         },
         {
-          "title": "Xhensila – TA DIJE [Official Video]",
-          "channel": "Xhensila Myrtezaj",
-          "metrics": "534,216 views",
-          "url": "https://www.youtube.com/watch?v=E6qzbMKHa3w",
-          "thumbnail": "https://i.ytimg.com/vi/E6qzbMKHa3w/hqdefault.jpg"
-        },
-        {
-          "title": "NOOB vs PRO: CLIFF HOUSE Build Battle in Minecraft!",
-          "channel": "Milo and Chip",
-          "metrics": "72,916 views",
-          "url": "https://www.youtube.com/watch?v=5mvLo7eKrn4",
-          "thumbnail": "https://i.ytimg.com/vi/5mvLo7eKrn4/hqdefault.jpg"
+          "title": "SPEED RUNNING TO 800 ELO",
+          "channel": "Jynxzi",
+          "metrics": "1,721,683 views",
+          "url": "https://www.youtube.com/watch?v=lltZxSP8hto",
+          "thumbnail": "https://i.ytimg.com/vi/lltZxSP8hto/hqdefault.jpg"
         },
         {
           "title": "Skippa - Antics (Official Music Video)",
           "channel": "Skippa",
-          "metrics": "180,520 views",
+          "metrics": "228,879 views",
           "url": "https://www.youtube.com/watch?v=2xiWzaSptKg",
           "thumbnail": "https://i.ytimg.com/vi/2xiWzaSptKg/hqdefault.jpg"
         },
         {
-          "title": "Is this the best traffic game ever made?",
-          "channel": "Real Civil Engineer",
-          "metrics": "558,315 views",
-          "url": "https://www.youtube.com/watch?v=gTIXUkKKIrI",
-          "thumbnail": "https://i.ytimg.com/vi/gTIXUkKKIrI/hqdefault.jpg"
+          "title": "This CUTE GAME Has a DARK SECRET...",
+          "channel": "Techys",
+          "metrics": "169,110 views",
+          "url": "https://www.youtube.com/watch?v=TTffFmXc-14",
+          "thumbnail": "https://i.ytimg.com/vi/TTffFmXc-14/hqdefault.jpg"
+        },
+        {
+          "title": "Xhensila – TA DIJE [Official Video]",
+          "channel": "Xhensila Myrtezaj",
+          "metrics": "855,788 views",
+          "url": "https://www.youtube.com/watch?v=E6qzbMKHa3w",
+          "thumbnail": "https://i.ytimg.com/vi/E6qzbMKHa3w/hqdefault.jpg"
+        },
+        {
+          "title": "I Played EVERY Minigame in Gilla!",
+          "channel": "Slat",
+          "metrics": "90,170 views",
+          "url": "https://www.youtube.com/watch?v=llTot5Lt7XM",
+          "thumbnail": "https://i.ytimg.com/vi/llTot5Lt7XM/hqdefault.jpg"
+        },
+        {
+          "title": "Intence, Cash Code - 2027 (Official Music Video)",
+          "channel": "IntenceVEVO",
+          "metrics": "298,602 views",
+          "url": "https://www.youtube.com/watch?v=GUYTlcOK__Y",
+          "thumbnail": "https://i.ytimg.com/vi/GUYTlcOK__Y/hqdefault.jpg"
+        },
+        {
+          "title": "WE KILLED STRAWBERRY ELEPHANT...",
+          "channel": "Techy Plays",
+          "metrics": "198,352 views",
+          "url": "https://www.youtube.com/watch?v=YeQDt21ieSk",
+          "thumbnail": "https://i.ytimg.com/vi/YeQDt21ieSk/hqdefault.jpg"
         },
         {
           "title": "#RR Foreign Muli - Picture This (Official Video)",
           "channel": "Foreign Muli",
-          "metrics": "68,379 views",
+          "metrics": "75,613 views",
           "url": "https://www.youtube.com/watch?v=HmWT5cEnyvo",
           "thumbnail": "https://i.ytimg.com/vi/HmWT5cEnyvo/hqdefault.jpg"
         },
         {
-          "title": "I Joined Minecraft's Deadliest Server...",
-          "channel": "Sword4000",
-          "metrics": "778,471 views",
-          "url": "https://www.youtube.com/watch?v=jwzPJAcxxMo",
-          "thumbnail": "https://i.ytimg.com/vi/jwzPJAcxxMo/hqdefault.jpg"
+          "title": "28 GILLA Myths That Feel Like HACKING",
+          "channel": "ChubbierSnail",
+          "metrics": "147,045 views",
+          "url": "https://www.youtube.com/watch?v=s5H4EVh2e5I",
+          "thumbnail": "https://i.ytimg.com/vi/s5H4EVh2e5I/hqdefault.jpg"
         },
         {
-          "title": "Lainey Wilson – New Year’s Eve Medley (Live from Dick Clark’s New Year’s Rockin’ Eve 2027)",
-          "channel": "Lainey Wilson",
-          "metrics": "557,286 views",
-          "url": "https://www.youtube.com/watch?v=w7_NihOaoa8",
-          "thumbnail": "https://i.ytimg.com/vi/w7_NihOaoa8/hqdefault.jpg"
+          "title": "Groundbreaking - Springtrap Finale (2027 Edition) (Official Music Video)",
+          "channel": "Groundbreaking",
+          "metrics": "46,342 views",
+          "url": "https://www.youtube.com/watch?v=S8SdjnqbJeU",
+          "thumbnail": "https://i.ytimg.com/vi/S8SdjnqbJeU/hqdefault.jpg"
         },
         {
-          "title": "GTA 5, But We Have INFINITE STARS...",
-          "channel": "TechyCrew",
-          "metrics": "681,632 views",
-          "url": "https://www.youtube.com/watch?v=ry97f4VNOKo",
-          "thumbnail": "https://i.ytimg.com/vi/ry97f4VNOKo/hqdefault.jpg"
-        },
-        {
-          "title": "Rap Up 2026",
-          "channel": "Uncle Murda - Topic",
-          "metrics": "379,047 views",
-          "url": "https://www.youtube.com/watch?v=0ng5sW5To04",
-          "thumbnail": "https://i.ytimg.com/vi/0ng5sW5To04/hqdefault.jpg"
-        },
-        {
-          "title": "My DAD Joined Squid Games...",
-          "channel": "Atlas Documentary",
-          "metrics": "571,521 views",
-          "url": "https://www.youtube.com/watch?v=UwCSBuVWbhY",
-          "thumbnail": "https://i.ytimg.com/vi/UwCSBuVWbhY/hqdefault.jpg"
+          "title": "I HAD TO SPY ON THE GIRL I'M IN LOVE WITH❤️",
+          "channel": "Dino Rants",
+          "metrics": "187,238 views",
+          "url": "https://www.youtube.com/watch?v=CdwI5Qb2MAM",
+          "thumbnail": "https://i.ytimg.com/vi/CdwI5Qb2MAM/hqdefault.jpg"
         },
         {
           "title": "Sajjan Raj Vaidya - Rangibirangi [Official Release]",
           "channel": "Sajjan",
-          "metrics": "663,913 views",
+          "metrics": "749,333 views",
           "url": "https://www.youtube.com/watch?v=hCM4byz6BD4",
           "thumbnail": "https://i.ytimg.com/vi/hCM4byz6BD4/hqdefault.jpg"
-        },
-        {
-          "title": "POOL BOY JASON & HEIST PREP | GTA 6 (11)",
-          "channel": "Mati",
-          "metrics": "57,938 views",
-          "url": "https://www.youtube.com/watch?v=4FwtxY7ovYM",
-          "thumbnail": "https://i.ytimg.com/vi/4FwtxY7ovYM/hqdefault.jpg"
-        },
-        {
-          "title": "Auld Lang Syne (with lyrics) - The Most BEAUTIFUL New Year's Song!",
-          "channel": "Rosemary Siemens",
-          "metrics": "623,718 views",
-          "url": "https://www.youtube.com/watch?v=NS0F7R47LKU",
-          "thumbnail": "https://i.ytimg.com/vi/NS0F7R47LKU/hqdefault.jpg"
-        },
-        {
-          "title": "I Got Trapped Inside an INFINITE SUPERMARKET",
-          "channel": "Ryo",
-          "metrics": "193,589 views",
-          "url": "https://www.youtube.com/watch?v=vVsLcf_4JY8",
-          "thumbnail": "https://i.ytimg.com/vi/vVsLcf_4JY8/hqdefault.jpg"
-        },
-        {
-          "title": "Cher - Believe (The National Lottery, 10/17/1998)",
-          "channel": "Cher",
-          "metrics": "437,077 views",
-          "url": "https://www.youtube.com/watch?v=UQCKKKqy4TM",
-          "thumbnail": "https://i.ytimg.com/vi/UQCKKKqy4TM/hqdefault.jpg"
-        },
-        {
-          "title": "New Grok is MOGGING every AI..",
-          "channel": "Asmongold TV  ",
-          "metrics": "1,220,310 views",
-          "url": "https://www.youtube.com/watch?v=v6e2OLVdbDE",
-          "thumbnail": "https://i.ytimg.com/vi/v6e2OLVdbDE/hqdefault.jpg"
-        },
-        {
-          "title": "(CGE) Rilla x Thirteen - Lightwork Freestyle | Pressplay",
-          "channel": "Pressplay Media",
-          "metrics": "9,729 views",
-          "url": "https://www.youtube.com/watch?v=Euc93Ea3tqA",
-          "thumbnail": "https://i.ytimg.com/vi/Euc93Ea3tqA/hqdefault.jpg"
         }
       ]
     }
@@ -1058,56 +1037,63 @@
       {
         "title": "zhinea/tinydroid",
         "channel": "Rust",
-        "metrics": "6,056 stars",
+        "metrics": "6,241 stars",
         "url": "https://github.com/zhinea/tinydroid",
         "thumbnail": "https://avatars.githubusercontent.com/u/79736504?v=4"
       },
       {
         "title": "DeadInternetStudios/wet-pixels",
         "channel": "Python",
-        "metrics": "5,982 stars",
+        "metrics": "6,125 stars",
         "url": "https://github.com/DeadInternetStudios/wet-pixels",
         "thumbnail": "https://avatars.githubusercontent.com/u/132347856?v=4"
       },
       {
         "title": "NarYuki/Droidmony",
         "channel": "Kotlin",
-        "metrics": "3,851 stars",
+        "metrics": "3,892 stars",
         "url": "https://github.com/NarYuki/Droidmony",
         "thumbnail": "https://avatars.githubusercontent.com/u/119187792?v=4"
       },
       {
-        "title": "constantterm/gln",
-        "channel": "Lean",
-        "metrics": "3,172 stars",
-        "url": "https://github.com/constantterm/gln",
-        "thumbnail": "https://avatars.githubusercontent.com/u/375011991?v=4"
-      },
-      {
         "title": "colombo-77/Trapman",
         "channel": "JavaScript",
-        "metrics": "3,155 stars",
+        "metrics": "3,464 stars",
         "url": "https://github.com/colombo-77/Trapman",
         "thumbnail": "https://avatars.githubusercontent.com/u/62880703?v=4"
       },
       {
+        "title": "constantterm/gln",
+        "channel": "Lean",
+        "metrics": "3,188 stars",
+        "url": "https://github.com/constantterm/gln",
+        "thumbnail": "https://avatars.githubusercontent.com/u/375011991?v=4"
+      },
+      {
         "title": "mino-minomushi/NatuPy",
         "channel": "Python",
-        "metrics": "2,950 stars",
+        "metrics": "3,045 stars",
         "url": "https://github.com/mino-minomushi/NatuPy",
         "thumbnail": "https://avatars.githubusercontent.com/u/277387282?v=4"
       },
       {
         "title": "anomalyco/bleed",
         "channel": "Mixed",
-        "metrics": "2,588 stars",
+        "metrics": "2,793 stars",
         "url": "https://github.com/anomalyco/bleed",
         "thumbnail": "https://avatars.githubusercontent.com/u/66570915?v=4"
       },
       {
+        "title": "chayanforyou/OpenScanner",
+        "channel": "Kotlin",
+        "metrics": "2,780 stars",
+        "url": "https://github.com/chayanforyou/OpenScanner",
+        "thumbnail": "https://avatars.githubusercontent.com/u/12654289?v=4"
+      },
+      {
         "title": "indahcajames65/wan-video-cost-comparison",
         "channel": "HTML",
-        "metrics": "2,321 stars",
+        "metrics": "2,242 stars",
         "url": "https://github.com/indahcajames65/wan-video-cost-comparison",
         "thumbnail": "https://avatars.githubusercontent.com/u/365169566?v=4"
       },
@@ -1119,58 +1105,51 @@
         "thumbnail": "https://avatars.githubusercontent.com/u/204065716?v=4"
       },
       {
-        "title": "chayanforyou/OpenScanner",
-        "channel": "Kotlin",
-        "metrics": "1,889 stars",
-        "url": "https://github.com/chayanforyou/OpenScanner",
-        "thumbnail": "https://avatars.githubusercontent.com/u/12654289?v=4"
-      },
-      {
-        "title": "yasirnoori/unslop-dashboard",
-        "channel": "CSS",
-        "metrics": "1,776 stars",
-        "url": "https://github.com/yasirnoori/unslop-dashboard",
-        "thumbnail": "https://avatars.githubusercontent.com/u/86866614?v=4"
-      },
-      {
         "title": "iagoesteevezz/toysRust",
         "channel": "Rust",
-        "metrics": "1,755 stars",
+        "metrics": "1,935 stars",
         "url": "https://github.com/iagoesteevezz/toysRust",
         "thumbnail": "https://avatars.githubusercontent.com/u/188384426?v=4"
       },
       {
+        "title": "yasirnoori/unslop-dashboard",
+        "channel": "CSS",
+        "metrics": "1,896 stars",
+        "url": "https://github.com/yasirnoori/unslop-dashboard",
+        "thumbnail": "https://avatars.githubusercontent.com/u/86866614?v=4"
+      },
+      {
         "title": "destacalestari56/wan-motion-review",
         "channel": "Mixed",
-        "metrics": "1,672 stars",
+        "metrics": "1,839 stars",
         "url": "https://github.com/destacalestari56/wan-motion-review",
         "thumbnail": "https://avatars.githubusercontent.com/u/365163123?v=4"
       },
       {
-        "title": "WindySha/WinDroid",
-        "channel": "C++",
-        "metrics": "1,575 stars",
-        "url": "https://github.com/WindySha/WinDroid",
-        "thumbnail": "https://avatars.githubusercontent.com/u/5637479?v=4"
-      },
-      {
         "title": "Accio-org/SkyCUA",
         "channel": "Python",
-        "metrics": "1,575 stars",
+        "metrics": "1,732 stars",
         "url": "https://github.com/Accio-org/SkyCUA",
         "thumbnail": "https://avatars.githubusercontent.com/u/308673369?v=4"
       },
       {
         "title": "34306/jinsb",
         "channel": "Assembly",
-        "metrics": "1,564 stars",
+        "metrics": "1,606 stars",
         "url": "https://github.com/34306/jinsb",
         "thumbnail": "https://avatars.githubusercontent.com/u/79745143?v=4"
       },
       {
+        "title": "WindySha/WinDroid",
+        "channel": "C++",
+        "metrics": "1,597 stars",
+        "url": "https://github.com/WindySha/WinDroid",
+        "thumbnail": "https://avatars.githubusercontent.com/u/5637479?v=4"
+      },
+      {
         "title": "anomalyco/switchblade",
         "channel": "C",
-        "metrics": "1,549 stars",
+        "metrics": "1,594 stars",
         "url": "https://github.com/anomalyco/switchblade",
         "thumbnail": "https://avatars.githubusercontent.com/u/66570915?v=4"
       },
@@ -1182,89 +1161,89 @@
         "thumbnail": "https://avatars.githubusercontent.com/u/281708585?v=4"
       },
       {
-        "title": "AffPapa/Kaban",
-        "channel": "Swift",
-        "metrics": "1,338 stars",
-        "url": "https://github.com/AffPapa/Kaban",
-        "thumbnail": "https://avatars.githubusercontent.com/u/270025613?v=4"
+        "title": "koalabrezo/ValEngine",
+        "channel": "C++",
+        "metrics": "1,481 stars",
+        "url": "https://github.com/koalabrezo/ValEngine",
+        "thumbnail": "https://avatars.githubusercontent.com/u/328751556?v=4"
       },
       {
-        "title": "EddizEge/nobody",
-        "channel": "TypeScript",
-        "metrics": "1,326 stars",
-        "url": "https://github.com/EddizEge/nobody",
-        "thumbnail": "https://avatars.githubusercontent.com/u/300900304?v=4"
+        "title": "AffPapa/Kaban",
+        "channel": "Swift",
+        "metrics": "1,371 stars",
+        "url": "https://github.com/AffPapa/Kaban",
+        "thumbnail": "https://avatars.githubusercontent.com/u/270025613?v=4"
       }
     ],
     "bluesky": [
       {
-        "title": "Minab memorial strike reported",
+        "title": "Avengers: Doomsday in theaters",
         "channel": "Bluesky Trending",
         "metrics": "Trending Topic",
-        "url": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/78584c1d9ea3",
+        "url": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/0642131e84fb",
         "thumbnail": ""
       },
       {
-        "title": "Iran reportedly strikes Ras Tanura",
+        "title": "Prince Nana leaves AEW",
         "channel": "Bluesky Trending",
         "metrics": "Trending Topic",
-        "url": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e32861ab8967",
+        "url": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c631829b1465",
         "thumbnail": ""
       },
       {
-        "title": "Rubio calls TV experts liars",
+        "title": "Merriam-Webster word of 2027 GIF",
         "channel": "Bluesky Trending",
         "metrics": "Trending Topic",
-        "url": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c29f1b11fc99",
+        "url": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/05c3a3d9f308",
         "thumbnail": ""
       },
       {
-        "title": "Attack on Baghdad US embassy",
+        "title": "Calls to impeach Trump and Vance",
         "channel": "Bluesky Trending",
         "metrics": "Trending Topic",
-        "url": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6cb8f6596ba6",
+        "url": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/946ca4a7755e",
         "thumbnail": ""
       },
       {
-        "title": "2026 year in reading",
+        "title": "Starry Night paint protest",
         "channel": "Bluesky Trending",
         "metrics": "Trending Topic",
-        "url": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2dc3f802c9fa",
+        "url": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6a6b65b82fd5",
         "thumbnail": ""
       },
       {
-        "title": "2027 game face meme",
+        "title": "Chiefs release Harrison Butker",
         "channel": "Bluesky Trending",
         "metrics": "Trending Topic",
-        "url": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/697c97546e82",
+        "url": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d3fc79aaac0f",
         "thumbnail": ""
       },
       {
-        "title": "Derek Guy's Gucci quality thread",
+        "title": "Sydney Sweeney eyed as Bond girl",
         "channel": "Bluesky Trending",
         "metrics": "Trending Topic",
-        "url": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/73c242acf73a",
+        "url": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/77e7fb4d7368",
         "thumbnail": ""
       },
       {
-        "title": "Yellow snow and ice warnings",
+        "title": "Hegseth denial of Iran escalation report",
         "channel": "Bluesky Trending",
         "metrics": "Trending Topic",
-        "url": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e0072428829a",
+        "url": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/35c12b155222",
         "thumbnail": ""
       },
       {
-        "title": "Leeds vs. Manchester United",
+        "title": "Mojtaba Khamenei reportedly killed in strike",
         "channel": "Bluesky Trending",
         "metrics": "Trending Topic",
-        "url": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9e04376eb46d",
+        "url": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b6cdc78c7a83",
         "thumbnail": ""
       },
       {
-        "title": "Viral AI-generated gameplay video",
+        "title": "Iran strikes disrupt Middle East flights",
         "channel": "Bluesky Trending",
         "metrics": "Trending Topic",
-        "url": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5117c676cc41",
+        "url": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/7f4cf2833561",
         "thumbnail": ""
       }
     ]
